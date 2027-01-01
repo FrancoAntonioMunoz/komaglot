@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "Atajo: $1"
   },
+  "site": {
+    "message": "Página web"
+  },
   "pSettings": {
     "message": "Elegir con qué se traduce…"
   },

@@ -15,9 +15,12 @@ export function errorText(e) {
   return t(e.key, ...(pair ? e.args.map(langName) : e.args)) || e.message || e.error;
 }
 
-/** Pone los textos de la página: data-i18n (contenido) y data-i18n-title (ayuda). */
+const SITE = "https://komaglot.franco-works.com/"; // en inglés y en español
+
+/** Pone los textos de la página: data-i18n (contenido), data-i18n-title (ayuda) y data-site (enlace a la web). */
 export function translatePage() {
   document.documentElement.lang = t("lang");
   for (const el of document.querySelectorAll("[data-i18n]")) el.textContent = t(el.dataset.i18n);
   for (const el of document.querySelectorAll("[data-i18n-title]")) el.title = t(el.dataset.i18nTitle);
+  for (const a of document.querySelectorAll("a[data-site]")) a.href = SITE + (t("lang") === "es" ? "es/" : "");
 }

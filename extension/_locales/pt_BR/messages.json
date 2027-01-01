@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "Atalho: $1"
   },
+  "site": {
+    "message": "Site"
+  },
   "pSettings": {
     "message": "Escolher o que faz a tradução…"
   },

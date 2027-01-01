@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "快捷键：$1"
   },
+  "site": {
+    "message": "官方网站"
+  },
   "pSettings": {
     "message": "选择翻译方式…"
   },

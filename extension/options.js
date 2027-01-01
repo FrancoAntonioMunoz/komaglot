@@ -53,6 +53,7 @@ function found(cls, text) {
 
 async function main() {
   translatePage();
+  document.getElementById("version").textContent = chrome.runtime.getManifest().version;
   saved = (await chrome.storage.local.get({ engine: saved })).engine;
   if (!(await canTranslate())) {
     $("chromeName").textContent = t("wIncluded");

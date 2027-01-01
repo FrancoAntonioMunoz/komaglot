@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "단축키: $1"
   },
+  "site": {
+    "message": "웹사이트"
+  },
   "pSettings": {
     "message": "번역 방법 선택…"
   },

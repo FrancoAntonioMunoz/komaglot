@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "Scorciatoia: $1"
   },
+  "site": {
+    "message": "Sito web"
+  },
   "pSettings": {
     "message": "Scegli con cosa tradurre…"
   },

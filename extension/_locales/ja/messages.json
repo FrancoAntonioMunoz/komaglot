@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "ショートカット: $1"
   },
+  "site": {
+    "message": "ウェブサイト"
+  },
   "pSettings": {
     "message": "翻訳方法を選ぶ…"
   },

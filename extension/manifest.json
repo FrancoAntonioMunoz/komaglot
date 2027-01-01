@@ -2,6 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extName__",
   "version": "0.2.0",
+  "homepage_url": "https://komaglot.franco-works.com/",
   "description": "__MSG_extDescription__",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAymL2kwS5WtAJNsV5Od2bg+VsR2VN8/pcUw7df/aSkfh0+jI6HDrTUwNn9AtKcGe7qVG9ZFaYabyDO/Foz4hyVNs88q7U3CqvuwcpZuu+sC9OemknH/ROXSj3g8XQAcLE+saazunIKIAz6muqdzttizu/J1awEfLbSTgE6GSdfsPPzXZtaBb7LLj/aKVsRbYmVOoZHSUyLr9O0tLgLftqIgfLcHmrNVW1wNIaBjloGFP9dwvE0r5h1wA1rVbl/EPbLRRC7/xbuIS1b4W8AvB9wCaqhSklZMKwpCdVC9wi6zK8dvtMPq1SuSaEYV7aIowWy9vN9V6UIDk1wUElaQfuYwIDAQAB",
   "permissions": [

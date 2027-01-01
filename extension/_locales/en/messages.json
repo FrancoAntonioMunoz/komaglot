@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "Shortcut: $1"
   },
+  "site": {
+    "message": "Website"
+  },
   "pSettings": {
     "message": "Choose what does the translating…"
   },

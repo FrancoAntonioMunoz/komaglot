@@ -152,6 +152,9 @@
   "pShortcut": {
     "message": "Tastenkürzel: $1"
   },
+  "site": {
+    "message": "Website"
+  },
   "pSettings": {
     "message": "Womit übersetzt wird…"
   },
