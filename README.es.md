@@ -4,7 +4,7 @@
 
 Extensión de navegador que traduce cómics, manga, webtoons y páginas web mientras los lees. Lee el texto de las imágenes en tu propio equipo y pone la traducción en los globos.
 
-![Las mismas viñetas en japonés y traducidas al español](docs/demo.es.jpg)
+![Las mismas viñetas en japonés y traducidas al español](images/demo.es.jpg)
 
 *Traducido del japonés por la extensión, con un modelo de 9B (Qwen3.5) en un equipo doméstico. Cómic: [Pepper&Carrot](https://www.peppercarrot.com), de David Revoy, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es).*
 

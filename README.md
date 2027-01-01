@@ -4,7 +4,7 @@
 
 A browser extension that translates comics, manga, webtoons and web pages while you read them. It reads the text inside the images on your own computer and puts the translation in the speech bubbles.
 
-![The same panels in Japanese and translated into English](docs/demo.jpg)
+![The same panels in Japanese and translated into English](images/demo.jpg)
 
 *Translated from Japanese by the extension with a 9B model (Qwen3.5) running at home. Comic: [Pepper&Carrot](https://www.peppercarrot.com) by David Revoy, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 
