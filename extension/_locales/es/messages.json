@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "Traduce el texto y las imágenes de la página mientras lees: manga, webtoons y cómics, sin instalar nada más."
+  },
+  "cmdToggle": {
+    "message": "Traducir esta página / volver al original"
+  },
+  "wTitle": {
+    "message": "Lee en tu idioma"
+  },
+  "wIntro": {
+    "message": "Traduce cómics, manga, webtoons y páginas mientras las lees. Se prepara una sola vez."
+  },
+  "wTo": {
+    "message": "¿A qué idioma quieres traducir?"
+  },
+  "wFrom": {
+    "message": "¿En qué idiomas están los cómics que lees?"
+  },
+  "wFromHint": {
+    "message": "Elige uno o varios. Si aparece otro, su lector se descarga solo."
+  },
+  "wWith": {
+    "message": "¿Con qué se traduce?"
+  },
+  "wChrome": {
+    "message": "Traductor de Chrome"
+  },
+  "wChromeHint": {
+    "message": "Gratis y sin configurar nada. El texto no sale de tu equipo."
+  },
+  "wIncluded": {
+    "message": "Traductor incluido"
+  },
+  "wIncludedHint": {
+    "message": "Gratis y sin configurar nada. Usa los modelos abiertos de Firefox, y el texto no sale de tu equipo."
+  },
+  "wOwn": {
+    "message": "Modelo propio"
+  },
+  "wOwnHint": {
+    "message": "Mejor calidad. Necesitas LM Studio, Ollama, llama.cpp o un servicio con clave."
+  },
+  "wOwnSetup": {
+    "message": "Configurar el modelo"
+  },
+  "wOwnReady": {
+    "message": "Configurado: $1"
+  },
+  "wOwnPending": {
+    "message": "Falta configurarlo."
+  },
+  "wPrepare": {
+    "message": "Descargar y empezar ($1 MB)"
+  },
+  "wPrepareNone": {
+    "message": "Guardar y empezar"
+  },
+  "wPickOne": {
+    "message": "Elige al menos un idioma"
+  },
+  "wRetry": {
+    "message": "Reintentar"
+  },
+  "wReaderOf": {
+    "message": "Lector: $1"
+  },
+  "wPair": {
+    "message": "Traductor: $1 → $2"
+  },
+  "wPreparing": {
+    "message": "Preparando…"
+  },
+  "wDone": {
+    "message": "Listo"
+  },
+  "wFailed": {
+    "message": "No se pudo descargar"
+  },
+  "wAgain": {
+    "message": "Hace falta otro clic"
+  },
+  "wReadyTitle": {
+    "message": "Todo listo"
+  },
+  "wReady1": {
+    "message": "Abre una página o un capítulo."
+  },
+  "wReady2": {
+    "message": "Pulsa $1 o el ícono de Komaglot."
+  },
+  "wReady2NoKey": {
+    "message": "Pulsa el ícono de Komaglot."
+  },
+  "wReady3": {
+    "message": "Sigue leyendo: lo de más abajo se traduce antes de que llegues."
+  },
+  "wPin": {
+    "message": "Consejo: fija el ícono desde el botón de extensiones para tenerlo a mano."
+  },
+  "wPrivacy": {
+    "message": "Las imágenes se leen en tu equipo. Los lectores se descargan de Hugging Face una sola vez. El traductor incluido se descarga de Mozilla. Si usas un modelo propio, el texto se envía a la dirección que configures."
+  },
+  "wDetector": {
+    "message": "Buscador de globos"
+  },
+  "wFinder": {
+    "message": "Buscador de texto"
+  },
+  "lang": {
+    "message": "es"
+  },
+  "menuZone": {
+    "message": "Komaglot: traducir una zona de esta imagen"
+  },
+  "connecting": {
+    "message": "conectando…"
+  },
+  "pTranslate": {
+    "message": "Traducir esta página"
+  },
+  "pOriginal": {
+    "message": "Mostrar original"
+  },
+  "pUnavailable": {
+    "message": "No disponible en esta página"
+  },
+  "pAlways": {
+    "message": "Siempre en este sitio"
+  },
+  "pShots": {
+    "message": "Leer imágenes protegidas con captura"
+  },
+  "pShotsHint": {
+    "message": "Para imágenes que el sitio no deja descargar. En algunos navegadores la página se oscurece un instante."
+  },
+  "pImgSrc": {
+    "message": "Texto en las imágenes"
+  },
+  "pDst": {
+    "message": "Traducir a"
+  },
+  "pAuto": {
+    "message": "Detectar solo"
+  },
+  "pHint": {
+    "message": "Clic en un globo traducido: ver el original. Al pasar el mouse, ↻ lo traduce de nuevo."
+  },
+  "pShortcut": {
+    "message": "Atajo: $1"
+  },
+  "pSettings": {
+    "message": "Elegir con qué se traduce…"
+  },
+  "pOffline": {
+    "message": "sin conexión"
+  },
+  "pCold": {
+    "message": "$1: cargando el modelo"
+  },
+  "pGet": {
+    "message": "Descargar $1 → $2"
+  },
+  "pGetting": {
+    "message": "Descargando $1 → $2… $3"
+  },
+  "pGetRetry": {
+    "message": "Reintentar $1 → $2"
+  },
+  "oTitle": {
+    "message": "Con qué se traduce"
+  },
+  "oOwnHint": {
+    "message": "Mejor calidad. LM Studio, Ollama, llama.cpp o un servicio con clave, compatible con OpenAI. Basta un modelo de texto pequeño."
+  },
+  "oUrl": {
+    "message": "Dirección"
+  },
+  "oModel": {
+    "message": "Modelo"
+  },
+  "oKey": {
+    "message": "Clave (si hace falta)"
+  },
+  "oVision": {
+    "message": "El modelo acepta imágenes"
+  },
+  "oVisionHint": {
+    "message": "Se le envían solo los recortes de los globos que no se leyeron bien. El resto va como texto, que es más rápido."
+  },
+  "oSave": {
+    "message": "Guardar y probar"
+  },
+  "oTesting": {
+    "message": "Probando…"
+  },
+  "oOk": {
+    "message": "Guardado. $1 responde."
+  },
+  "oOkCold": {
+    "message": "Guardado. $1 responde, pero aún debe cargar el modelo."
+  },
+  "oFail": {
+    "message": "Guardado, pero no responde: $1"
+  },
+  "oWelcome": {
+    "message": "Volver a la preparación inicial"
+  },
+  "cReread": {
+    "message": "Volver a leer y traducir toda la imagen"
+  },
+  "cZone": {
+    "message": "Elegir una zona (viñeta o globo) y traducirla como una sola frase"
+  },
+  "cImgError": {
+    "message": "no se pudo leer la imagen"
+  },
+  "cShotBusy": {
+    "message": "leyendo desde la pantalla…"
+  },
+  "cShotWait": {
+    "message": "se leerá al verse en pantalla"
+  },
+  "cShotOff": {
+    "message": "imagen protegida · usa ⬚"
+  },
+  "cReading": {
+    "message": "leyendo imagen…"
+  },
+  "cTranslating": {
+    "message": "traduciendo $1/$2"
+  },
+  "cFailed": {
+    "message": "sin traducir: $1 · clic en el punto rojo"
+  },
+  "cRedo": {
+    "message": "Traducir de nuevo esta frase (puedes corregir lo que se leyó)"
+  },
+  "cEdTitle": {
+    "message": "Texto leído en la imagen"
+  },
+  "cEdDrag": {
+    "message": "arrastra para mover"
+  },
+  "cCancel": {
+    "message": "Cancelar"
+  },
+  "cAgain": {
+    "message": "Traducir de nuevo"
+  },
+  "cPending": {
+    "message": "Traduciendo…"
+  },
+  "cTipTr": {
+    "message": "Clic: ver el original · ↻: traducir de nuevo"
+  },
+  "cTipOrig": {
+    "message": "Clic: ver la traducción · ↻: traducir de nuevo"
+  },
+  "cTipFail": {
+    "message": "No se pudo traducir. Clic: reintentar · ↻: corregir el texto"
+  },
+  "cRetry": {
+    "message": "reintentar"
+  },
+  "cZoneHint": {
+    "message": "Arrastra sobre la viñeta o el globo · Esc para cancelar"
+  },
+  "cZoneEmpty": {
+    "message": "no se encontró texto en la zona"
+  },
+  "cPillText": {
+    "message": "texto $1/$2"
+  },
+  "cPillImg": {
+    "message": "imágenes $1/$2"
+  },
+  "cPillCold": {
+    "message": "El servidor está cargando el modelo (puede tardar unos minutos)…"
+  },
+  "cPillFailed": {
+    "message": "Textos sin traducir: $1"
+  },
+  "cPillRetry": {
+    "message": "clic para reintentar"
+  },
+  "cUpToDate": {
+    "message": "Al día"
+  },
+  "cPillShots": {
+    "message": "imágenes protegidas pendientes: $1 · se leen al verse en pantalla"
+  },
+  "cPillPack": {
+    "message": "falta un idioma: abre el menú de la extensión"
+  },
+  "cPillErrors": {
+    "message": "hubo errores en algunas imágenes"
+  },
+  "cPillScroll": {
+    "message": "lo nuevo se traduce al hacer scroll"
+  },
+  "cPillGet": {
+    "message": "Descargando el lector (solo la primera vez)…"
+  },
+  "cPillGetTr": {
+    "message": "Descargando el traductor (solo la primera vez)…"
+  },
+  "cLastError": {
+    "message": "Último error: $1"
+  },
+  "errLost": {
+    "message": "se perdió la conexión con la extensión"
+  },
+  "errNoReply": {
+    "message": "sin respuesta"
+  },
+  "errEngineStart": {
+    "message": "el motor de lectura no respondió"
+  },
+  "errEngineClosed": {
+    "message": "el motor de lectura se cerró"
+  },
+  "errNotVisible": {
+    "message": "la imagen no está visible"
+  },
+  "errImage": {
+    "message": "no se pudo descargar la imagen: $1"
+  },
+  "errNeedsPair": {
+    "message": "falta descargar el traductor $1 → $2: abre el menú de la extensión"
+  },
+  "errNoPair": {
+    "message": "no hay traductor de $1 a $2"
+  },
+  "errNoUrl": {
+    "message": "falta la dirección del servidor en las opciones"
+  },
+  "errTimeout": {
+    "message": "$1 no respondió a tiempo"
+  },
+  "errConnect": {
+    "message": "no se pudo conectar con $1"
+  },
+  "errStatus": {
+    "message": "$1 respondió $2: $3"
+  },
+  "errBadReply": {
+    "message": "el servidor dio una respuesta que no se entiende"
+  },
+  "errNoModel": {
+    "message": "el modelo «$1» no está en el servidor. Disponibles: $2"
+  },
+  "errModelGet": {
+    "message": "no se pudo completar la descarga ($1)"
+  },
+  "errModelBad": {
+    "message": "la descarga llegó incompleta o no es la esperada"
+  },
+  "pHintAlt": {
+    "message": "Alt+clic en un texto de la página: ver el original."
+  },
+  "fTitle": {
+    "message": "Traducir un archivo"
+  },
+  "fIntro": {
+    "message": "Abre un cómic en PDF, CBZ o imágenes y guárdalo traducido en PDF."
+  },
+  "fChoose": {
+    "message": "Elegir archivos"
+  },
+  "fDrop": {
+    "message": "o arrástralos hasta aquí"
+  },
+  "fStart": {
+    "message": "Traducir"
+  },
+  "fCancel": {
+    "message": "Cancelar"
+  },
+  "fProgress": {
+    "message": "Página $1 de $2"
+  },
+  "fDone": {
+    "message": "Listo. Páginas: $1"
+  },
+  "fPartial": {
+    "message": "Páginas con texto sin traducir: $1."
+  },
+  "fRetry": {
+    "message": "Reintentar"
+  },
+  "fSave": {
+    "message": "Guardar PDF"
+  },
+  "fNoPages": {
+    "message": "No hay páginas en estos archivos."
+  },
+  "fBad": {
+    "message": "No se pudo abrir $1."
+  },
+  "fPassword": {
+    "message": "$1 está protegido con contraseña."
+  },
+  "fRights": {
+    "message": "Úsalo con archivos que tengas derecho a copiar."
+  },
+  "errEmpty": {
+    "message": "«$1» respondió vacío. Si razona antes de responder, elige «Sin razonar» en las opciones o prueba otro modelo."
+  },
+  "oThink": {
+    "message": "Razonamiento"
+  },
+  "oThinkHint": {
+    "message": "Razonar antes de traducir puede tardar el doble o más."
+  },
+  "oThinkOff": {
+    "message": "Sin razonar (más rápido)"
+  },
+  "oThinkLow": {
+    "message": "Poco"
+  },
+  "oThinkHigh": {
+    "message": "Mucho"
+  },
+  "oThinkAuto": {
+    "message": "Como lo tenga el servidor"
+  },
+  "oFind": {
+    "message": "Buscar modelos"
+  },
+  "oFinding": {
+    "message": "Buscando modelos…"
+  },
+  "oFound": {
+    "message": "Modelos disponibles: $1"
+  },
+  "oPick": {
+    "message": "Elige un modelo"
+  },
+  "oLoaded": {
+    "message": "$1 (cargado)"
+  },
+  "oOther": {
+    "message": "Escribir otro nombre…"
+  },
+  "oReasoned": {
+    "message": "Tardó $1 s y razonó antes de responder."
+  },
+  "oDirect": {
+    "message": "Tardó $1 s, sin razonar."
+  }
+}

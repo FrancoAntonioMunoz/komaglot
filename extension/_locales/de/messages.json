@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "Übersetzt Text und Bilder der Seite beim Lesen: Manga, Webtoons und Comics, ohne weitere Installation."
+  },
+  "cmdToggle": {
+    "message": "Diese Seite übersetzen / Original anzeigen"
+  },
+  "wTitle": {
+    "message": "Lies in deiner Sprache"
+  },
+  "wIntro": {
+    "message": "Übersetzt Comics, Manga, Webtoons und Webseiten, während du sie liest. Die Einrichtung ist nur einmal nötig."
+  },
+  "wTo": {
+    "message": "In welche Sprache soll übersetzt werden?"
+  },
+  "wFrom": {
+    "message": "In welchen Sprachen sind deine Comics?"
+  },
+  "wFromHint": {
+    "message": "Wähle eine oder mehrere. Taucht eine andere auf, wird ihr Leser automatisch geladen."
+  },
+  "wWith": {
+    "message": "Womit wird übersetzt?"
+  },
+  "wChrome": {
+    "message": "Chrome-Übersetzer"
+  },
+  "wChromeHint": {
+    "message": "Kostenlos, ohne Einrichtung. Der Text verlässt deinen Computer nicht."
+  },
+  "wIncluded": {
+    "message": "Enthaltener Übersetzer"
+  },
+  "wIncludedHint": {
+    "message": "Kostenlos, ohne Einrichtung. Nutzt die offenen Modelle von Firefox, und der Text verlässt deinen Computer nicht."
+  },
+  "wOwn": {
+    "message": "Eigenes Modell"
+  },
+  "wOwnHint": {
+    "message": "Bessere Qualität. Du brauchst LM Studio, Ollama, llama.cpp oder einen Dienst mit API-Schlüssel."
+  },
+  "wOwnSetup": {
+    "message": "Modell einrichten"
+  },
+  "wOwnReady": {
+    "message": "Eingerichtet: $1"
+  },
+  "wOwnPending": {
+    "message": "Noch nicht eingerichtet."
+  },
+  "wPrepare": {
+    "message": "Herunterladen und loslegen ($1 MB)"
+  },
+  "wPrepareNone": {
+    "message": "Speichern und loslegen"
+  },
+  "wPickOne": {
+    "message": "Wähle mindestens eine Sprache"
+  },
+  "wRetry": {
+    "message": "Erneut versuchen"
+  },
+  "wReaderOf": {
+    "message": "Leser: $1"
+  },
+  "wPair": {
+    "message": "Übersetzer: $1 → $2"
+  },
+  "wPreparing": {
+    "message": "Wird vorbereitet…"
+  },
+  "wDone": {
+    "message": "Fertig"
+  },
+  "wFailed": {
+    "message": "Download fehlgeschlagen"
+  },
+  "wAgain": {
+    "message": "Noch ein Klick nötig"
+  },
+  "wReadyTitle": {
+    "message": "Alles bereit"
+  },
+  "wReady1": {
+    "message": "Öffne eine Seite oder ein Kapitel."
+  },
+  "wReady2": {
+    "message": "Drücke $1 oder klicke auf das Komaglot-Symbol."
+  },
+  "wReady2NoKey": {
+    "message": "Klicke auf das Komaglot-Symbol."
+  },
+  "wReady3": {
+    "message": "Lies einfach weiter: Was weiter unten steht, ist übersetzt, bevor du dort ankommst."
+  },
+  "wPin": {
+    "message": "Tipp: Hefte das Symbol über die Erweiterungen-Schaltfläche an, damit es griffbereit ist."
+  },
+  "wPrivacy": {
+    "message": "Bilder werden auf deinem Computer gelesen. Die Leser werden einmalig von Hugging Face geladen. Der enthaltene Übersetzer wird von Mozilla geladen. Mit einem eigenen Modell wird der Text an die von dir angegebene Adresse gesendet."
+  },
+  "wDetector": {
+    "message": "Sprechblasen-Erkennung"
+  },
+  "wFinder": {
+    "message": "Text-Erkennung"
+  },
+  "lang": {
+    "message": "de"
+  },
+  "menuZone": {
+    "message": "Komaglot: Bereich dieses Bildes übersetzen"
+  },
+  "connecting": {
+    "message": "verbinde…"
+  },
+  "pTranslate": {
+    "message": "Diese Seite übersetzen"
+  },
+  "pOriginal": {
+    "message": "Original anzeigen"
+  },
+  "pUnavailable": {
+    "message": "Auf dieser Seite nicht verfügbar"
+  },
+  "pAlways": {
+    "message": "Immer auf dieser Website"
+  },
+  "pShots": {
+    "message": "Geschützte Bilder vom Bildschirm lesen"
+  },
+  "pShotsHint": {
+    "message": "Für Bilder, die sich nicht herunterladen lassen. Manche Browser verdunkeln die Seite kurz."
+  },
+  "pImgSrc": {
+    "message": "Text in Bildern"
+  },
+  "pDst": {
+    "message": "Übersetzen in"
+  },
+  "pAuto": {
+    "message": "Automatisch"
+  },
+  "pHint": {
+    "message": "Klick auf eine übersetzte Sprechblase zeigt das Original. Beim Überfahren übersetzt ↻ sie neu."
+  },
+  "pShortcut": {
+    "message": "Tastenkürzel: $1"
+  },
+  "pSettings": {
+    "message": "Womit übersetzt wird…"
+  },
+  "pOffline": {
+    "message": "nicht verbunden"
+  },
+  "pCold": {
+    "message": "$1: Modell wird geladen"
+  },
+  "pGet": {
+    "message": "$1 → $2 herunterladen"
+  },
+  "pGetting": {
+    "message": "$1 → $2 wird geladen… $3"
+  },
+  "pGetRetry": {
+    "message": "Erneut versuchen: $1 → $2"
+  },
+  "oTitle": {
+    "message": "Womit übersetzt wird"
+  },
+  "oOwnHint": {
+    "message": "Bessere Qualität. LM Studio, Ollama, llama.cpp oder ein OpenAI-kompatibler Dienst mit Schlüssel. Ein kleines Textmodell genügt."
+  },
+  "oUrl": {
+    "message": "Adresse"
+  },
+  "oModel": {
+    "message": "Modell"
+  },
+  "oKey": {
+    "message": "API-Schlüssel (falls nötig)"
+  },
+  "oVision": {
+    "message": "Das Modell akzeptiert Bilder"
+  },
+  "oVisionHint": {
+    "message": "Es werden nur Ausschnitte der Sprechblasen gesendet, die nicht gut gelesen wurden. Der Rest geht als Text, das ist schneller."
+  },
+  "oSave": {
+    "message": "Speichern und testen"
+  },
+  "oTesting": {
+    "message": "Wird getestet…"
+  },
+  "oOk": {
+    "message": "Gespeichert. $1 antwortet."
+  },
+  "oOkCold": {
+    "message": "Gespeichert. $1 antwortet, muss das Modell aber noch laden."
+  },
+  "oFail": {
+    "message": "Gespeichert, aber keine Antwort: $1"
+  },
+  "oWelcome": {
+    "message": "Zurück zur Ersteinrichtung"
+  },
+  "cReread": {
+    "message": "Ganzes Bild neu lesen und übersetzen"
+  },
+  "cZone": {
+    "message": "Bereich (Panel oder Sprechblase) wählen und als einen Satz übersetzen"
+  },
+  "cImgError": {
+    "message": "Bild konnte nicht gelesen werden"
+  },
+  "cShotBusy": {
+    "message": "wird vom Bildschirm gelesen…"
+  },
+  "cShotWait": {
+    "message": "wird gelesen, sobald es sichtbar ist"
+  },
+  "cShotOff": {
+    "message": "geschütztes Bild · nutze ⬚"
+  },
+  "cReading": {
+    "message": "Bild wird gelesen…"
+  },
+  "cTranslating": {
+    "message": "übersetze $1/$2"
+  },
+  "cFailed": {
+    "message": "nicht übersetzt: $1 · auf den roten Punkt klicken"
+  },
+  "cRedo": {
+    "message": "Diesen Satz neu übersetzen (der gelesene Text lässt sich korrigieren)"
+  },
+  "cEdTitle": {
+    "message": "Im Bild gelesener Text"
+  },
+  "cEdDrag": {
+    "message": "zum Verschieben ziehen"
+  },
+  "cCancel": {
+    "message": "Abbrechen"
+  },
+  "cAgain": {
+    "message": "Neu übersetzen"
+  },
+  "cPending": {
+    "message": "Wird übersetzt…"
+  },
+  "cTipTr": {
+    "message": "Klick: Original ansehen · ↻: neu übersetzen"
+  },
+  "cTipOrig": {
+    "message": "Klick: Übersetzung ansehen · ↻: neu übersetzen"
+  },
+  "cTipFail": {
+    "message": "Übersetzung fehlgeschlagen. Klick: erneut versuchen · ↻: Text korrigieren"
+  },
+  "cRetry": {
+    "message": "erneut versuchen"
+  },
+  "cZoneHint": {
+    "message": "Über Panel oder Sprechblase ziehen · Esc zum Abbrechen"
+  },
+  "cZoneEmpty": {
+    "message": "kein Text im Bereich gefunden"
+  },
+  "cPillText": {
+    "message": "Text $1/$2"
+  },
+  "cPillImg": {
+    "message": "Bilder $1/$2"
+  },
+  "cPillCold": {
+    "message": "Der Server lädt das Modell (kann einige Minuten dauern)…"
+  },
+  "cPillFailed": {
+    "message": "Nicht übersetzte Texte: $1"
+  },
+  "cPillRetry": {
+    "message": "zum Wiederholen klicken"
+  },
+  "cUpToDate": {
+    "message": "Alles übersetzt"
+  },
+  "cPillShots": {
+    "message": "geschützte Bilder übrig: $1 · werden gelesen, sobald sichtbar"
+  },
+  "cPillPack": {
+    "message": "eine Sprache fehlt: öffne das Menü der Erweiterung"
+  },
+  "cPillErrors": {
+    "message": "Fehler bei einigen Bildern"
+  },
+  "cPillScroll": {
+    "message": "Neues wird beim Scrollen übersetzt"
+  },
+  "cPillGet": {
+    "message": "Leser wird geladen (nur beim ersten Mal)…"
+  },
+  "cPillGetTr": {
+    "message": "Übersetzer wird geladen (nur beim ersten Mal)…"
+  },
+  "cLastError": {
+    "message": "Letzter Fehler: $1"
+  },
+  "errLost": {
+    "message": "die Verbindung zur Erweiterung ist abgebrochen"
+  },
+  "errNoReply": {
+    "message": "keine Antwort"
+  },
+  "errEngineStart": {
+    "message": "die Leseeinheit hat nicht geantwortet"
+  },
+  "errEngineClosed": {
+    "message": "die Leseeinheit wurde beendet"
+  },
+  "errNotVisible": {
+    "message": "das Bild ist nicht sichtbar"
+  },
+  "errImage": {
+    "message": "Bild konnte nicht geladen werden: $1"
+  },
+  "errNeedsPair": {
+    "message": "der Übersetzer $1 → $2 muss geladen werden: öffne das Menü der Erweiterung"
+  },
+  "errNoPair": {
+    "message": "kein Übersetzer für $1 → $2"
+  },
+  "errNoUrl": {
+    "message": "in den Optionen fehlt die Serveradresse"
+  },
+  "errTimeout": {
+    "message": "$1 hat nicht rechtzeitig geantwortet"
+  },
+  "errConnect": {
+    "message": "keine Verbindung zu $1"
+  },
+  "errStatus": {
+    "message": "$1 antwortete $2: $3"
+  },
+  "errBadReply": {
+    "message": "die Antwort des Servers ist unverständlich"
+  },
+  "errNoModel": {
+    "message": "das Modell „$1“ ist nicht auf dem Server. Verfügbar: $2"
+  },
+  "errModelGet": {
+    "message": "der Download ist fehlgeschlagen ($1)"
+  },
+  "errModelBad": {
+    "message": "der Download ist unvollständig oder nicht der erwartete"
+  },
+  "pHintAlt": {
+    "message": "Alt+Klick auf Text der Seite zeigt das Original."
+  },
+  "fTitle": {
+    "message": "Datei übersetzen"
+  },
+  "fIntro": {
+    "message": "Öffne einen Comic als PDF, CBZ oder Bilder und speichere ihn übersetzt als PDF."
+  },
+  "fChoose": {
+    "message": "Dateien auswählen"
+  },
+  "fDrop": {
+    "message": "oder hierher ziehen"
+  },
+  "fStart": {
+    "message": "Übersetzen"
+  },
+  "fCancel": {
+    "message": "Abbrechen"
+  },
+  "fProgress": {
+    "message": "Seite $1 von $2"
+  },
+  "fDone": {
+    "message": "Fertig. Seiten: $1"
+  },
+  "fPartial": {
+    "message": "Seiten mit nicht übersetztem Text: $1."
+  },
+  "fRetry": {
+    "message": "Erneut versuchen"
+  },
+  "fSave": {
+    "message": "PDF speichern"
+  },
+  "fNoPages": {
+    "message": "Diese Dateien enthalten keine Seiten."
+  },
+  "fBad": {
+    "message": "$1 konnte nicht geöffnet werden."
+  },
+  "fPassword": {
+    "message": "$1 ist passwortgeschützt."
+  },
+  "fRights": {
+    "message": "Verwende nur Dateien, die du kopieren darfst."
+  },
+  "errEmpty": {
+    "message": "„$1“ hat leer geantwortet. Falls es vor der Antwort nachdenkt, schalte das in den Optionen aus oder nimm ein anderes Modell."
+  },
+  "oThink": {
+    "message": "Nachdenken"
+  },
+  "oThinkHint": {
+    "message": "Vor dem Übersetzen nachzudenken kann doppelt so lange dauern oder länger."
+  },
+  "oThinkOff": {
+    "message": "Aus (schneller)"
+  },
+  "oThinkLow": {
+    "message": "Wenig"
+  },
+  "oThinkHigh": {
+    "message": "Viel"
+  },
+  "oThinkAuto": {
+    "message": "Wie auf dem Server eingestellt"
+  },
+  "oFind": {
+    "message": "Modelle suchen"
+  },
+  "oFinding": {
+    "message": "Modelle werden gesucht…"
+  },
+  "oFound": {
+    "message": "Verfügbare Modelle: $1"
+  },
+  "oPick": {
+    "message": "Modell auswählen"
+  },
+  "oLoaded": {
+    "message": "$1 (geladen)"
+  },
+  "oOther": {
+    "message": "Anderen Namen eingeben…"
+  },
+  "oReasoned": {
+    "message": "Dauer: $1 s, mit Nachdenken vor der Antwort."
+  },
+  "oDirect": {
+    "message": "Dauer: $1 s, ohne Nachdenken."
+  }
+}

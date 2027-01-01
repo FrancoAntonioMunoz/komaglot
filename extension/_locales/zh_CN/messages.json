@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "边读边翻译网页中的文字和图片：支持日漫、韩漫和各类漫画，无需安装其他软件。"
+  },
+  "cmdToggle": {
+    "message": "翻译此页面 / 恢复原文"
+  },
+  "wTitle": {
+    "message": "用你的语言阅读"
+  },
+  "wIntro": {
+    "message": "在阅读漫画、条漫和网页的同时进行翻译。只需准备一次。"
+  },
+  "wTo": {
+    "message": "想翻译成哪种语言？"
+  },
+  "wFrom": {
+    "message": "你看的漫画是什么语言？"
+  },
+  "wFromHint": {
+    "message": "可选一种或多种。遇到其他语言时，会自动下载对应的识别数据。"
+  },
+  "wWith": {
+    "message": "用什么来翻译？"
+  },
+  "wChrome": {
+    "message": "Chrome 内置翻译"
+  },
+  "wChromeHint": {
+    "message": "免费，无需设置。文字不会离开你的电脑。"
+  },
+  "wIncluded": {
+    "message": "自带翻译"
+  },
+  "wIncludedHint": {
+    "message": "免费，无需设置。使用 Firefox 的开放模型，文字不会离开你的电脑。"
+  },
+  "wOwn": {
+    "message": "自己的模型"
+  },
+  "wOwnHint": {
+    "message": "质量更好。需要 LM Studio、Ollama、llama.cpp 或带密钥的服务。"
+  },
+  "wOwnSetup": {
+    "message": "设置模型"
+  },
+  "wOwnReady": {
+    "message": "已设置：$1"
+  },
+  "wOwnPending": {
+    "message": "尚未设置。"
+  },
+  "wPrepare": {
+    "message": "下载并开始（$1 MB）"
+  },
+  "wPrepareNone": {
+    "message": "保存并开始"
+  },
+  "wPickOne": {
+    "message": "请至少选择一种语言"
+  },
+  "wRetry": {
+    "message": "重试"
+  },
+  "wReaderOf": {
+    "message": "识别数据：$1"
+  },
+  "wPair": {
+    "message": "翻译：$1 → $2"
+  },
+  "wPreparing": {
+    "message": "准备中…"
+  },
+  "wDone": {
+    "message": "完成"
+  },
+  "wFailed": {
+    "message": "下载失败"
+  },
+  "wAgain": {
+    "message": "还需要再点击一次"
+  },
+  "wReadyTitle": {
+    "message": "一切就绪"
+  },
+  "wReady1": {
+    "message": "打开一个网页或一话漫画。"
+  },
+  "wReady2": {
+    "message": "按 $1 或点击 Komaglot 图标。"
+  },
+  "wReady2NoKey": {
+    "message": "点击 Komaglot 图标。"
+  },
+  "wReady3": {
+    "message": "继续往下读：后面的内容会在你读到之前翻译好。"
+  },
+  "wPin": {
+    "message": "提示：可在扩展程序按钮中固定图标，方便使用。"
+  },
+  "wPrivacy": {
+    "message": "图片在你的电脑上识别。识别数据只需从 Hugging Face 下载一次。自带翻译从 Mozilla 下载。如果使用自己的模型，文字会发送到你设置的地址。"
+  },
+  "wDetector": {
+    "message": "对话框检测"
+  },
+  "wFinder": {
+    "message": "文字检测"
+  },
+  "lang": {
+    "message": "zh-CN"
+  },
+  "menuZone": {
+    "message": "Komaglot：翻译此图片的一部分"
+  },
+  "connecting": {
+    "message": "正在连接…"
+  },
+  "pTranslate": {
+    "message": "翻译此页面"
+  },
+  "pOriginal": {
+    "message": "显示原文"
+  },
+  "pUnavailable": {
+    "message": "此页面无法使用"
+  },
+  "pAlways": {
+    "message": "在此网站始终翻译"
+  },
+  "pShots": {
+    "message": "从屏幕读取受保护的图片"
+  },
+  "pShotsHint": {
+    "message": "用于网站不允许下载的图片。某些浏览器会让页面短暂变暗。"
+  },
+  "pImgSrc": {
+    "message": "图片中的语言"
+  },
+  "pDst": {
+    "message": "翻译成"
+  },
+  "pAuto": {
+    "message": "自动检测"
+  },
+  "pHint": {
+    "message": "点击已翻译的对话框可查看原文。鼠标悬停后按 ↻ 可重新翻译。"
+  },
+  "pShortcut": {
+    "message": "快捷键：$1"
+  },
+  "pSettings": {
+    "message": "选择翻译方式…"
+  },
+  "pOffline": {
+    "message": "未连接"
+  },
+  "pCold": {
+    "message": "$1：正在加载模型"
+  },
+  "pGet": {
+    "message": "下载 $1 → $2"
+  },
+  "pGetting": {
+    "message": "正在下载 $1 → $2… $3"
+  },
+  "pGetRetry": {
+    "message": "重试：$1 → $2"
+  },
+  "oTitle": {
+    "message": "翻译方式"
+  },
+  "oOwnHint": {
+    "message": "质量更好。可用 LM Studio、Ollama、llama.cpp 或兼容 OpenAI 的服务。小型文本模型就够了。"
+  },
+  "oUrl": {
+    "message": "地址"
+  },
+  "oModel": {
+    "message": "模型"
+  },
+  "oKey": {
+    "message": "密钥（如需要）"
+  },
+  "oVision": {
+    "message": "模型支持图片"
+  },
+  "oVisionHint": {
+    "message": "只发送未能准确识别的对话框截图，其余以文字发送，速度更快。"
+  },
+  "oSave": {
+    "message": "保存并测试"
+  },
+  "oTesting": {
+    "message": "正在测试…"
+  },
+  "oOk": {
+    "message": "已保存。$1 响应正常。"
+  },
+  "oOkCold": {
+    "message": "已保存。$1 有响应，但仍需加载模型。"
+  },
+  "oFail": {
+    "message": "已保存，但没有响应：$1"
+  },
+  "oWelcome": {
+    "message": "返回初始设置"
+  },
+  "cReread": {
+    "message": "重新识别并翻译整张图片"
+  },
+  "cZone": {
+    "message": "选择一个区域（分格或对话框），作为一句话翻译"
+  },
+  "cImgError": {
+    "message": "无法识别图片"
+  },
+  "cShotBusy": {
+    "message": "正在从屏幕读取…"
+  },
+  "cShotWait": {
+    "message": "出现在屏幕上时读取"
+  },
+  "cShotOff": {
+    "message": "受保护的图片 · 请用 ⬚"
+  },
+  "cReading": {
+    "message": "正在识别图片…"
+  },
+  "cTranslating": {
+    "message": "正在翻译 $1/$2"
+  },
+  "cFailed": {
+    "message": "未翻译：$1 · 点击红点"
+  },
+  "cRedo": {
+    "message": "重新翻译这句话（可以修改识别的文字）"
+  },
+  "cEdTitle": {
+    "message": "从图片识别的文字"
+  },
+  "cEdDrag": {
+    "message": "拖动可移动"
+  },
+  "cCancel": {
+    "message": "取消"
+  },
+  "cAgain": {
+    "message": "重新翻译"
+  },
+  "cPending": {
+    "message": "正在翻译…"
+  },
+  "cTipTr": {
+    "message": "点击：查看原文 · ↻：重新翻译"
+  },
+  "cTipOrig": {
+    "message": "点击：查看译文 · ↻：重新翻译"
+  },
+  "cTipFail": {
+    "message": "翻译失败。点击：重试 · ↻：修改文字"
+  },
+  "cRetry": {
+    "message": "重试"
+  },
+  "cZoneHint": {
+    "message": "在分格或对话框上拖动 · 按 Esc 取消"
+  },
+  "cZoneEmpty": {
+    "message": "该区域没有找到文字"
+  },
+  "cPillText": {
+    "message": "文字 $1/$2"
+  },
+  "cPillImg": {
+    "message": "图片 $1/$2"
+  },
+  "cPillCold": {
+    "message": "服务器正在加载模型（可能需要几分钟）…"
+  },
+  "cPillFailed": {
+    "message": "未翻译的文字：$1"
+  },
+  "cPillRetry": {
+    "message": "点击重试"
+  },
+  "cUpToDate": {
+    "message": "已全部翻译"
+  },
+  "cPillShots": {
+    "message": "剩余受保护的图片：$1 · 出现在屏幕上时读取"
+  },
+  "cPillPack": {
+    "message": "缺少一种语言：请打开扩展程序菜单"
+  },
+  "cPillErrors": {
+    "message": "部分图片出现错误"
+  },
+  "cPillScroll": {
+    "message": "滚动时会翻译新内容"
+  },
+  "cPillGet": {
+    "message": "正在下载识别数据（仅首次）…"
+  },
+  "cPillGetTr": {
+    "message": "正在下载翻译数据（仅首次）…"
+  },
+  "cLastError": {
+    "message": "最近的错误：$1"
+  },
+  "errLost": {
+    "message": "与扩展程序的连接已断开"
+  },
+  "errNoReply": {
+    "message": "没有响应"
+  },
+  "errEngineStart": {
+    "message": "识别引擎没有响应"
+  },
+  "errEngineClosed": {
+    "message": "识别引擎已关闭"
+  },
+  "errNotVisible": {
+    "message": "图片不在可见范围内"
+  },
+  "errImage": {
+    "message": "无法下载图片：$1"
+  },
+  "errNeedsPair": {
+    "message": "需要下载 $1 → $2 翻译：请打开扩展程序菜单"
+  },
+  "errNoPair": {
+    "message": "没有 $1 → $2 的翻译"
+  },
+  "errNoUrl": {
+    "message": "选项中缺少服务器地址"
+  },
+  "errTimeout": {
+    "message": "$1 响应超时"
+  },
+  "errConnect": {
+    "message": "无法连接到 $1"
+  },
+  "errStatus": {
+    "message": "$1 返回 $2：$3"
+  },
+  "errBadReply": {
+    "message": "无法理解服务器的响应"
+  },
+  "errNoModel": {
+    "message": "服务器上没有模型“$1”。可用：$2"
+  },
+  "errModelGet": {
+    "message": "下载失败（$1）"
+  },
+  "errModelBad": {
+    "message": "下载的数据不完整或与预期不符"
+  },
+  "pHintAlt": {
+    "message": "按住 Alt 点击网页文字可查看原文。"
+  },
+  "fTitle": {
+    "message": "翻译文件"
+  },
+  "fIntro": {
+    "message": "打开 PDF、CBZ 或图片格式的漫画，并保存为翻译后的 PDF。"
+  },
+  "fChoose": {
+    "message": "选择文件"
+  },
+  "fDrop": {
+    "message": "或拖放到此处"
+  },
+  "fStart": {
+    "message": "翻译"
+  },
+  "fCancel": {
+    "message": "取消"
+  },
+  "fProgress": {
+    "message": "第 $1 页，共 $2 页"
+  },
+  "fDone": {
+    "message": "完成。页数：$1"
+  },
+  "fPartial": {
+    "message": "仍有未翻译文字的页面：$1"
+  },
+  "fRetry": {
+    "message": "重试"
+  },
+  "fSave": {
+    "message": "保存 PDF"
+  },
+  "fNoPages": {
+    "message": "这些文件中没有页面。"
+  },
+  "fBad": {
+    "message": "无法打开 $1。"
+  },
+  "fPassword": {
+    "message": "$1 受密码保护。"
+  },
+  "fRights": {
+    "message": "请仅用于您有权复制的文件。"
+  },
+  "errEmpty": {
+    "message": "“$1”返回了空回复。如果它在回答前会先推理，请在选项中关闭推理，或换用其他模型。"
+  },
+  "oThink": {
+    "message": "推理"
+  },
+  "oThinkHint": {
+    "message": "翻译前先推理，耗时可能达到两倍或更多。"
+  },
+  "oThinkOff": {
+    "message": "关闭（更快）"
+  },
+  "oThinkLow": {
+    "message": "较少"
+  },
+  "oThinkHigh": {
+    "message": "较多"
+  },
+  "oThinkAuto": {
+    "message": "按服务器设置"
+  },
+  "oFind": {
+    "message": "查找模型"
+  },
+  "oFinding": {
+    "message": "正在查找模型…"
+  },
+  "oFound": {
+    "message": "可用模型：$1"
+  },
+  "oPick": {
+    "message": "选择模型"
+  },
+  "oLoaded": {
+    "message": "$1（已加载）"
+  },
+  "oOther": {
+    "message": "输入其他名称…"
+  },
+  "oReasoned": {
+    "message": "用时 $1 秒，回答前进行了推理。"
+  },
+  "oDirect": {
+    "message": "用时 $1 秒，未推理。"
+  }
+}

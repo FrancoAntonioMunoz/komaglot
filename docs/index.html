@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Komaglot: read comics in your language</title>
+<meta name="description" content="Free, open source browser extension that translates comics, manga, webtoons and web pages while you read them.">
+<meta property="og:title" content="Komaglot: read comics in your language">
+<meta property="og:description" content="Free, open source browser extension that translates comics, manga, webtoons and web pages while you read them.">
+<link rel="alternate" hreflang="es" href="es/">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="#top"><img src="icon.png" alt="">Komaglot</a><a class="opt" href="#how">How it works</a><a class="opt" href="#privacy">Privacy</a><a href="#install">Install</a><a href="es/" lang="es" hreflang="es">Español</a></div></nav>
+<header class="hero" id="top"><div class="wrap">
+  <h1>Read comics in your language</h1>
+  <p class="lead">Komaglot translates manga, webtoons, comics and web pages while you read them. It is a free browser extension, and its code is open.</p>
+  <div class="actions"><a class="button main" href="#install">Install it</a><a class="button" href="https://github.com/FrancoAntonioMunoz/komaglot">View the code</a></div>
+  <figure>
+    <div class="window">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i><span>Chapter 6, page 4</span><img src="icon.png" alt=""></div>
+      <div class="compare">
+        <img src="page-ja.jpg" alt="Japanese"><img src="page-en.jpg" alt="English">
+        <b>Japanese</b><b>English</b><i></i>
+        <input type="range" id="compare" min="0" max="100" value="38" aria-label="Compare the original with the translation">
+      </div>
+    </div>
+    <figcaption>Drag to compare. Real output from the extension with a 9B model on a home graphics card. Comic: <a href="https://www.peppercarrot.com">Pepper&amp;Carrot</a> by David Revoy, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped and translated.</figcaption>
+  </figure>
+</div></header>
+<main class="wrap">
+<section id="how">
+  <h2>Everything happens on the page</h2>
+  <p class="soft">You read as usual. Komaglot finds the text in the images and puts the translation in its place.</p>
+  <div class="grid">
+    <div class="card wide"><div class="show" aria-hidden="true"><div class="pages"><div class=now><span>Page 4, on screen</span><em class=ok>Translated</em></div><div><span>Page 5</span><em class=ok>Translated</em></div><div><span>Page 6</span><em>Translating…</em></div></div></div><h3>Stays ahead of you</h3><p>Whatever is a couple of screens further down is translated before you reach it.</p></div>
+    <div class="card"><div class="show" aria-hidden="true"><div class="vert" lang="ja">魔女を忘れる<br>なんて！</div></div><h3>Reads vertical text</h3><p>Japanese bubbles are read top to bottom and right to left.</p></div>
+    <div class="card"><div class="show" aria-hidden="true"><div class="edit">Text read from the image<div lang="en">I have a zombi potion</div><span>Translate again</span></div></div><h3>Fix what it misread</h3><p>Press ↻ on a bubble, correct the text and translate it again.</p></div>
+    <div class="card"><div class="show" aria-hidden="true"><div class="zone" lang="en"><span>I never thought</span><span>you'd come back</span></div></div><h3>Join split sentences</h3><p>Select an area and it is translated as one sentence.</p></div>
+    <div class="card"><div class="show" aria-hidden="true"><kbd><span>Alt</span> <span>T</span></kbd></div><h3>One shortcut</h3><p>Translate the page, or go back to the original. Click any bubble to compare.</p></div>
+    <div class="card full"><h3>Translate your files</h3><p>Open a PDF, a CBZ or images from the menu and save them translated as a PDF.</p></div>
+    <div class="card full"><div class="show" ><ul class="langs"><li lang="ja">日本語</li><li lang="ko">한국어</li><li lang="zh">中文</li><li lang="en">English</li><li lang="es">Español</li><li lang="pt">Português</li><li lang="fr">Français</li><li lang="de">Deutsch</li><li lang="it">Italiano</li><li lang="ru">Русский</li></ul></div><h3>Knows the language</h3><p>It checks the text and picks the right reader. You don't have to choose.</p></div>
+  </div>
+</section>
+<section>
+  <h2>Choose what does the translating</h2>
+  <div class="grid">
+    <div class="card half"><h3>The free translator</h3><p>Nothing to set up. It uses Chrome's translator or, in Brave and Opera, Firefox's open models. The text is translated on your computer. It is quite literal, so jokes and names can suffer.</p></div>
+    <div class="card half"><h3>Your own model</h3><p>Better quality. It works with LM Studio, Ollama, llama.cpp or any OpenAI-compatible service. A small text-only model is enough.</p></div>
+  </div>
+</section>
+<div class="privacy" id="privacy">
+  <h2>Your reading stays yours</h2>
+  <p>There are no accounts, ads or analytics. Images are read on your computer. Text only leaves it if you choose a model hosted somewhere else, and then it goes only to the address you set.</p>
+  <a class="button" href="https://github.com/FrancoAntonioMunoz/komaglot/blob/main/PRIVACY.md">Read the privacy policy</a>
+</div>
+<section class="split" id="install">
+  <div>
+    <h2>Install</h2>
+    <p>It isn't in the Chrome Web Store yet. For now you load it by hand, with <a href="https://nodejs.org">Node.js</a> 22 or later installed:</p>
+    <ol><li>Download the code from <a href="https://github.com/FrancoAntonioMunoz/komaglot">GitHub</a>.</li><li>In its folder, run <code>node scripts/vendor.mjs</code>.</li><li>Open <code>chrome://extensions</code>, turn on Developer mode, choose Load unpacked and select the <code>extension</code> folder.</li><li>Follow the setup page. It downloads 22 to 30 MB to read one language. In Brave and Opera, the translator adds 24 to 76 MB.</li></ol>
+  </div>
+  <div>
+    <h2>Browsers</h2>
+    <dl>
+      <div><dt>Chrome</dt><dd>Tested on desktop. Its translator needs version 138 or later.</dd></div>
+      <div><dt>Brave, Opera GX</dt><dd>Tested. They use Firefox's translation models.</dd></div>
+      <div><dt>Edge</dt><dd>Should work, not tested yet.</dd></div>
+      <div><dt>Firefox, Safari</dt><dd>Not supported.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><a href="https://github.com/FrancoAntonioMunoz/komaglot">Source code</a> under the GNU GPL v3. Corrections to the interface translations are welcome. Made by <a href="https://franco-works.com">Franco Muñoz</a>.</div></footer>
+<script>
+const range = document.getElementById("compare");
+const show = () => range.parentElement.style.setProperty("--at", range.value + "%");
+range.addEventListener("input", show);
+show(); // el navegador puede recordar otra posición
+</script>
+</body>
+</html>

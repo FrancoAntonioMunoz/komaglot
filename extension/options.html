@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title data-i18n="oTitle"></title>
+<style>
+  :root { --bg: #fff; --fg: #0f172a; --muted: #64748b; --line: #e2e8f0; --accent: #3b82f6; --ok: #16a34a; --err: #dc2626; --field: #f8fafc; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --line: #1e293b; --field: #1e293b; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0 auto; padding: 32px 20px; max-width: 620px; background: var(--bg); color: var(--fg); font: 14px/1.5 "Segoe UI", system-ui, sans-serif; }
+  h1 { margin: 0 0 20px; font-size: 20px; }
+  .card { display: flex; gap: 12px; padding: 14px; border: 1px solid var(--line); border-radius: 10px; margin-bottom: 10px; cursor: pointer; }
+  .card:has(input:checked) { border-color: var(--accent); }
+  .card b { display: block; }
+  .muted { color: var(--muted); font-size: 13px; }
+  fieldset { border: 0; margin: 16px 0 0; padding: 0; display: grid; gap: 12px; }
+  .field { display: grid; gap: 6px; }
+  .pick { display: flex; gap: 8px; }
+  .pick select { flex: 1; min-width: 0; }
+  button.second { background: none; border: 1px solid var(--accent); color: var(--accent); white-space: nowrap; }
+  #found.err { color: var(--err); }
+  fieldset label { display: grid; gap: 4px; }
+  fieldset label.check { display: flex; gap: 8px; align-items: baseline; }
+  input[type=text], input[type=url], input[type=password], select { width: 100%; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--field); color: var(--fg); font: inherit; }
+  .actions { display: flex; align-items: center; gap: 12px; margin-top: 18px; }
+  button { padding: 9px 16px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font: 600 14px "Segoe UI", sans-serif; cursor: pointer; }
+  #result.ok { color: var(--ok); } #result.err { color: var(--err); }
+</style>
+</head>
+<body>
+<h1 data-i18n="oTitle"></h1>
+<form id="form">
+  <label class="card"><input type="radio" name="backend" value="chrome">
+    <span><b id="chromeName" data-i18n="wChrome"></b><span class="muted" id="chromeHint" data-i18n="wChromeHint"></span></span></label>
+  <label class="card"><input type="radio" name="backend" value="openai">
+    <span><b data-i18n="wOwn"></b><span class="muted" data-i18n="oOwnHint"></span></span></label>
+  <fieldset id="own">
+    <label><span data-i18n="oUrl"></span> <input type="url" id="baseUrl" placeholder="http://localhost:8080/v1"></label>
+    <label><span data-i18n="oKey"></span> <input type="password" id="apiKey" autocomplete="off"></label>
+    <div class="field"><label for="models" data-i18n="oModel"></label>
+      <div class="pick"><select id="models" hidden></select><button type="button" class="second" id="find" data-i18n="oFind"></button></div>
+      <input type="text" id="model" autocomplete="off">
+      <span class="muted" id="found" role="status"></span></div>
+    <label><span data-i18n="oThink"></span> <select id="thinking">
+      <option value="off" data-i18n="oThinkOff"></option><option value="low" data-i18n="oThinkLow"></option>
+      <option value="high" data-i18n="oThinkHigh"></option><option value="auto" data-i18n="oThinkAuto"></option>
+    </select><span class="muted" data-i18n="oThinkHint"></span></label>
+    <label class="check"><input type="checkbox" id="vision"><span><span data-i18n="oVision"></span><br><span class="muted" data-i18n="oVisionHint"></span></span></label>
+  </fieldset>
+  <div class="actions"><button type="submit" data-i18n="oSave"></button><span id="result" role="status"></span></div>
+</form>
+<p class="muted" style="margin-top:28px"><a href="welcome.html" style="color:var(--accent)" data-i18n="oWelcome"></a></p>
+<script type="module" src="options.js"></script>
+</body>
+</html>

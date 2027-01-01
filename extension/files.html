@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<link rel="icon" href="icon.png">
+<title data-i18n="fTitle"></title>
+<style>
+  :root { --bg: #fff; --fg: #0f172a; --muted: #5b6b82; --line: #dbe3ee; --accent: #2563eb; --ok: #15803d; --err: #dc2626; --field: #f5f8fc; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --line: #293548; --accent: #3b82f6; --ok: #4ade80; --err: #f87171; --field: #172033; } }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0 auto; padding: 48px 20px 64px; max-width: 760px; background: var(--bg); color: var(--fg); font: 15px/1.55 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; gap: 16px; align-items: center; margin-bottom: 28px; }
+  header img { width: 56px; height: 56px; }
+  h1 { margin: 0; font-size: 26px; line-height: 1.2; text-wrap: balance; }
+  p { margin: 4px 0; }
+  .muted { color: var(--muted); font-size: 13.5px; }
+  #drop { display: block; position: relative; padding: 36px 20px; border: 2px dashed var(--line); border-radius: 12px; background: var(--field); text-align: center; cursor: pointer; }
+  #drop.over, #drop:focus-within { border-color: var(--accent); }
+  #drop input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; }
+  #drop b { display: block; color: var(--accent); overflow-wrap: anywhere; }
+  .row { display: flex; flex-wrap: wrap; gap: 16px; margin: 20px 0; }
+  .row label { display: grid; gap: 4px; flex: 1 1 220px; }
+  select { padding: 9px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--field); color: var(--fg); font: inherit; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+  button { padding: 11px 20px; border: 1px solid var(--accent); border-radius: 9px; background: var(--accent); color: #fff; font: 600 15px "Segoe UI", system-ui, sans-serif; cursor: pointer; }
+  button.second { background: none; color: var(--accent); }
+  button:disabled { opacity: .55; cursor: default; }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  progress { width: 100%; height: 6px; margin-top: 20px; accent-color: var(--accent); }
+  #state { min-height: 1.55em; margin: 6px 0 20px; }
+  #state.ok { color: var(--ok); } #state.err { color: var(--err); }
+  #pages { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; align-items: start; }
+  #pages a { display: block; max-height: 260px; overflow: hidden; border: 1px solid var(--line); border-radius: 8px; }
+  #pages a.err { border: 2px solid var(--err); }
+  #pages img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+<header><img src="icon.png" alt=""><div><h1 data-i18n="fTitle"></h1><p class="muted" data-i18n="fIntro"></p></div></header>
+<label id="drop"><input type="file" id="file" multiple accept=".pdf,.cbz,.zip,image/*"><b id="chosen" data-i18n="fChoose"></b><span class="muted" data-i18n="fDrop"></span></label>
+<div class="row">
+  <label><span data-i18n="pImgSrc"></span><select id="src"></select></label>
+  <label><span data-i18n="pDst"></span><select id="dst"></select></label>
+</div>
+<div class="actions">
+  <button type="button" id="go" disabled data-i18n="fStart"></button>
+  <button type="button" id="cancel" class="second" hidden data-i18n="fCancel"></button>
+  <button type="button" id="save" hidden data-i18n="fSave"></button>
+  <button type="button" id="retry" class="second" hidden data-i18n="fRetry"></button>
+  <span id="packs" class="actions"></span>
+</div>
+<progress id="bar" hidden></progress>
+<p id="state" role="status"></p>
+<div id="pages"></div>
+<p class="muted" data-i18n="fRights"></p>
+<script type="module" src="files.js"></script>
+</body>
+</html>

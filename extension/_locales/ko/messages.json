@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "읽는 동안 페이지의 글과 이미지를 번역합니다. 만화, 웹툰, 코믹스를 지원하며 다른 프로그램을 설치할 필요가 없습니다."
+  },
+  "cmdToggle": {
+    "message": "이 페이지 번역 / 원문으로 돌아가기"
+  },
+  "wTitle": {
+    "message": "내 언어로 읽기"
+  },
+  "wIntro": {
+    "message": "만화, 웹툰, 코믹스와 웹페이지를 읽는 동안 번역합니다. 준비는 처음 한 번만 하면 됩니다."
+  },
+  "wTo": {
+    "message": "어떤 언어로 번역할까요?"
+  },
+  "wFrom": {
+    "message": "읽는 만화는 어떤 언어인가요?"
+  },
+  "wFromHint": {
+    "message": "하나 이상 선택하세요. 다른 언어가 나오면 인식 데이터를 자동으로 내려받습니다."
+  },
+  "wWith": {
+    "message": "무엇으로 번역할까요?"
+  },
+  "wChrome": {
+    "message": "Chrome 번역기"
+  },
+  "wChromeHint": {
+    "message": "무료이며 설정이 필요 없습니다. 글이 컴퓨터 밖으로 나가지 않습니다."
+  },
+  "wIncluded": {
+    "message": "포함된 번역기"
+  },
+  "wIncludedHint": {
+    "message": "무료이며 설정이 필요 없습니다. Firefox의 공개 모델을 사용하며 글이 컴퓨터 밖으로 나가지 않습니다."
+  },
+  "wOwn": {
+    "message": "내 모델"
+  },
+  "wOwnHint": {
+    "message": "품질이 더 좋습니다. LM Studio, Ollama, llama.cpp 또는 API 키가 있는 서비스가 필요합니다."
+  },
+  "wOwnSetup": {
+    "message": "모델 설정"
+  },
+  "wOwnReady": {
+    "message": "설정됨: $1"
+  },
+  "wOwnPending": {
+    "message": "아직 설정되지 않았습니다."
+  },
+  "wPrepare": {
+    "message": "내려받고 시작하기 ($1 MB)"
+  },
+  "wPrepareNone": {
+    "message": "저장하고 시작하기"
+  },
+  "wPickOne": {
+    "message": "언어를 하나 이상 선택하세요"
+  },
+  "wRetry": {
+    "message": "다시 시도"
+  },
+  "wReaderOf": {
+    "message": "인식 데이터: $1"
+  },
+  "wPair": {
+    "message": "번역기: $1 → $2"
+  },
+  "wPreparing": {
+    "message": "준비 중…"
+  },
+  "wDone": {
+    "message": "완료"
+  },
+  "wFailed": {
+    "message": "내려받지 못했습니다"
+  },
+  "wAgain": {
+    "message": "한 번 더 클릭해 주세요"
+  },
+  "wReadyTitle": {
+    "message": "준비가 끝났습니다"
+  },
+  "wReady1": {
+    "message": "페이지나 만화를 엽니다."
+  },
+  "wReady2": {
+    "message": "$1을(를) 누르거나 Komaglot 아이콘을 클릭합니다."
+  },
+  "wReady2NoKey": {
+    "message": "Komaglot 아이콘을 클릭합니다."
+  },
+  "wReady3": {
+    "message": "계속 읽으세요. 아래쪽 내용은 도착하기 전에 미리 번역됩니다."
+  },
+  "wPin": {
+    "message": "팁: 확장 프로그램 버튼에서 아이콘을 고정해 두면 편리합니다."
+  },
+  "wPrivacy": {
+    "message": "이미지는 내 컴퓨터에서 인식합니다. 인식 데이터는 Hugging Face에서 한 번만 내려받습니다. 포함된 번역기는 Mozilla에서 내려받습니다. 내 모델을 사용하면 글이 설정한 주소로 전송됩니다."
+  },
+  "wDetector": {
+    "message": "말풍선 찾기"
+  },
+  "wFinder": {
+    "message": "글자 찾기"
+  },
+  "lang": {
+    "message": "ko"
+  },
+  "menuZone": {
+    "message": "Komaglot: 이 이미지의 일부 번역"
+  },
+  "connecting": {
+    "message": "연결 중…"
+  },
+  "pTranslate": {
+    "message": "이 페이지 번역"
+  },
+  "pOriginal": {
+    "message": "원문 보기"
+  },
+  "pUnavailable": {
+    "message": "이 페이지에서는 사용할 수 없음"
+  },
+  "pAlways": {
+    "message": "이 사이트에서 항상 번역"
+  },
+  "pShots": {
+    "message": "보호된 이미지를 화면에서 읽기"
+  },
+  "pShotsHint": {
+    "message": "사이트에서 내려받을 수 없는 이미지용입니다. 일부 브라우저에서는 화면이 잠깐 어두워집니다."
+  },
+  "pImgSrc": {
+    "message": "이미지 속 언어"
+  },
+  "pDst": {
+    "message": "번역할 언어"
+  },
+  "pAuto": {
+    "message": "자동 감지"
+  },
+  "pHint": {
+    "message": "번역된 말풍선을 클릭하면 원문이 보입니다. 마우스를 올리고 ↻를 누르면 다시 번역합니다."
+  },
+  "pShortcut": {
+    "message": "단축키: $1"
+  },
+  "pSettings": {
+    "message": "번역 방법 선택…"
+  },
+  "pOffline": {
+    "message": "연결 안 됨"
+  },
+  "pCold": {
+    "message": "$1: 모델 불러오는 중"
+  },
+  "pGet": {
+    "message": "$1 → $2 내려받기"
+  },
+  "pGetting": {
+    "message": "$1 → $2 내려받는 중… $3"
+  },
+  "pGetRetry": {
+    "message": "다시 시도: $1 → $2"
+  },
+  "oTitle": {
+    "message": "번역 방법"
+  },
+  "oOwnHint": {
+    "message": "품질이 더 좋습니다. LM Studio, Ollama, llama.cpp 또는 OpenAI 호환 서비스. 작은 텍스트 모델이면 충분합니다."
+  },
+  "oUrl": {
+    "message": "주소"
+  },
+  "oModel": {
+    "message": "모델"
+  },
+  "oKey": {
+    "message": "API 키 (필요한 경우)"
+  },
+  "oVision": {
+    "message": "이미지를 지원하는 모델"
+  },
+  "oVisionHint": {
+    "message": "제대로 읽지 못한 말풍선만 잘라서 보냅니다. 나머지는 텍스트로 보내므로 더 빠릅니다."
+  },
+  "oSave": {
+    "message": "저장하고 테스트"
+  },
+  "oTesting": {
+    "message": "테스트 중…"
+  },
+  "oOk": {
+    "message": "저장했습니다. $1이(가) 응답합니다."
+  },
+  "oOkCold": {
+    "message": "저장했습니다. $1이(가) 응답하지만 아직 모델을 불러와야 합니다."
+  },
+  "oFail": {
+    "message": "저장했지만 응답이 없습니다: $1"
+  },
+  "oWelcome": {
+    "message": "처음 설정으로 돌아가기"
+  },
+  "cReread": {
+    "message": "이미지 전체를 다시 읽고 번역"
+  },
+  "cZone": {
+    "message": "영역(칸이나 말풍선)을 골라 한 문장으로 번역"
+  },
+  "cImgError": {
+    "message": "이미지를 읽지 못했습니다"
+  },
+  "cShotBusy": {
+    "message": "화면에서 읽는 중…"
+  },
+  "cShotWait": {
+    "message": "화면에 보이면 읽습니다"
+  },
+  "cShotOff": {
+    "message": "보호된 이미지 · ⬚ 사용"
+  },
+  "cReading": {
+    "message": "이미지 읽는 중…"
+  },
+  "cTranslating": {
+    "message": "번역 중 $1/$2"
+  },
+  "cFailed": {
+    "message": "번역 안 됨: $1 · 빨간 점을 클릭"
+  },
+  "cRedo": {
+    "message": "이 문장 다시 번역 (인식된 글을 고칠 수 있음)"
+  },
+  "cEdTitle": {
+    "message": "이미지에서 읽은 글"
+  },
+  "cEdDrag": {
+    "message": "끌어서 이동"
+  },
+  "cCancel": {
+    "message": "취소"
+  },
+  "cAgain": {
+    "message": "다시 번역"
+  },
+  "cPending": {
+    "message": "번역 중…"
+  },
+  "cTipTr": {
+    "message": "클릭: 원문 보기 · ↻: 다시 번역"
+  },
+  "cTipOrig": {
+    "message": "클릭: 번역 보기 · ↻: 다시 번역"
+  },
+  "cTipFail": {
+    "message": "번역하지 못했습니다. 클릭: 다시 시도 · ↻: 글 고치기"
+  },
+  "cRetry": {
+    "message": "다시 시도"
+  },
+  "cZoneHint": {
+    "message": "칸이나 말풍선 위로 드래그 · Esc로 취소"
+  },
+  "cZoneEmpty": {
+    "message": "영역에서 글을 찾지 못했습니다"
+  },
+  "cPillText": {
+    "message": "글 $1/$2"
+  },
+  "cPillImg": {
+    "message": "이미지 $1/$2"
+  },
+  "cPillCold": {
+    "message": "서버가 모델을 불러오는 중입니다 (몇 분 걸릴 수 있음)…"
+  },
+  "cPillFailed": {
+    "message": "번역되지 않은 글: $1"
+  },
+  "cPillRetry": {
+    "message": "클릭하여 다시 시도"
+  },
+  "cUpToDate": {
+    "message": "모두 번역됨"
+  },
+  "cPillShots": {
+    "message": "남은 보호된 이미지: $1 · 화면에 보이면 읽습니다"
+  },
+  "cPillPack": {
+    "message": "언어가 하나 부족합니다. 확장 프로그램 메뉴를 여세요"
+  },
+  "cPillErrors": {
+    "message": "일부 이미지에서 오류가 발생했습니다"
+  },
+  "cPillScroll": {
+    "message": "스크롤하면 새 내용이 번역됩니다"
+  },
+  "cPillGet": {
+    "message": "인식 데이터 내려받는 중 (처음 한 번만)…"
+  },
+  "cPillGetTr": {
+    "message": "번역기 내려받는 중 (처음 한 번만)…"
+  },
+  "cLastError": {
+    "message": "마지막 오류: $1"
+  },
+  "errLost": {
+    "message": "확장 프로그램과의 연결이 끊겼습니다"
+  },
+  "errNoReply": {
+    "message": "응답 없음"
+  },
+  "errEngineStart": {
+    "message": "인식 엔진이 응답하지 않았습니다"
+  },
+  "errEngineClosed": {
+    "message": "인식 엔진이 종료되었습니다"
+  },
+  "errNotVisible": {
+    "message": "이미지가 화면에 보이지 않습니다"
+  },
+  "errImage": {
+    "message": "이미지를 내려받지 못했습니다: $1"
+  },
+  "errNeedsPair": {
+    "message": "$1 → $2 번역기를 내려받아야 합니다. 확장 프로그램 메뉴를 여세요"
+  },
+  "errNoPair": {
+    "message": "$1 → $2 번역기가 없습니다"
+  },
+  "errNoUrl": {
+    "message": "옵션에 서버 주소가 없습니다"
+  },
+  "errTimeout": {
+    "message": "$1이(가) 제시간에 응답하지 않았습니다"
+  },
+  "errConnect": {
+    "message": "$1에 연결하지 못했습니다"
+  },
+  "errStatus": {
+    "message": "$1 응답 $2: $3"
+  },
+  "errBadReply": {
+    "message": "서버의 응답을 이해할 수 없습니다"
+  },
+  "errNoModel": {
+    "message": "모델 “$1”이(가) 서버에 없습니다. 사용 가능: $2"
+  },
+  "errModelGet": {
+    "message": "내려받지 못했습니다 ($1)"
+  },
+  "errModelBad": {
+    "message": "내려받은 데이터가 불완전하거나 예상과 다릅니다"
+  },
+  "pHintAlt": {
+    "message": "페이지의 글은 Alt+클릭하면 원문이 보입니다."
+  },
+  "fTitle": {
+    "message": "파일 번역"
+  },
+  "fIntro": {
+    "message": "PDF, CBZ 또는 이미지로 된 만화를 열고 번역된 PDF로 저장합니다."
+  },
+  "fChoose": {
+    "message": "파일 선택"
+  },
+  "fDrop": {
+    "message": "또는 여기로 끌어다 놓기"
+  },
+  "fStart": {
+    "message": "번역"
+  },
+  "fCancel": {
+    "message": "취소"
+  },
+  "fProgress": {
+    "message": "$1/$2페이지"
+  },
+  "fDone": {
+    "message": "완료. 페이지 수: $1"
+  },
+  "fPartial": {
+    "message": "번역되지 않은 텍스트가 있는 페이지: $1"
+  },
+  "fRetry": {
+    "message": "다시 시도"
+  },
+  "fSave": {
+    "message": "PDF 저장"
+  },
+  "fNoPages": {
+    "message": "파일에 페이지가 없습니다."
+  },
+  "fBad": {
+    "message": "$1을(를) 열 수 없습니다."
+  },
+  "fPassword": {
+    "message": "$1은(는) 비밀번호로 보호되어 있습니다."
+  },
+  "fRights": {
+    "message": "복사할 권리가 있는 파일에만 사용하세요."
+  },
+  "errEmpty": {
+    "message": "“$1”이(가) 빈 응답을 보냈습니다. 답하기 전에 추론하는 모델이라면 설정에서 끄거나 다른 모델을 사용해 보세요."
+  },
+  "oThink": {
+    "message": "추론"
+  },
+  "oThinkHint": {
+    "message": "번역 전에 추론하면 시간이 두 배 이상 걸릴 수 있습니다."
+  },
+  "oThinkOff": {
+    "message": "끄기(더 빠름)"
+  },
+  "oThinkLow": {
+    "message": "적게"
+  },
+  "oThinkHigh": {
+    "message": "많이"
+  },
+  "oThinkAuto": {
+    "message": "서버 설정 따르기"
+  },
+  "oFind": {
+    "message": "모델 찾기"
+  },
+  "oFinding": {
+    "message": "모델을 찾는 중…"
+  },
+  "oFound": {
+    "message": "사용 가능한 모델: $1"
+  },
+  "oPick": {
+    "message": "모델 선택"
+  },
+  "oLoaded": {
+    "message": "$1(로드됨)"
+  },
+  "oOther": {
+    "message": "다른 이름 입력…"
+  },
+  "oReasoned": {
+    "message": "$1초 걸렸고, 답하기 전에 추론했습니다."
+  },
+  "oDirect": {
+    "message": "$1초 걸렸고, 추론하지 않았습니다."
+  }
+}

@@ -1,0 +1,61 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #0f172a; --muted: #64748b; --line: #e2e8f0;
+    --accent: #3b82f6; --ok: #16a34a; --warn: #d97706; --err: #dc2626; --field: #f8fafc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0f172a; --fg: #e2e8f0; --muted: #94a3b8; --line: #1e293b; --field: #1e293b; }
+  }
+  * { box-sizing: border-box; }
+  [hidden] { display: none !important; }
+  body { margin: 0; width: 280px; background: var(--bg); color: var(--fg);
+         font: 13px/1.4 "Segoe UI", system-ui, sans-serif; }
+  header { display: flex; align-items: center; justify-content: space-between;
+           padding: 12px 14px 10px; border-bottom: 1px solid var(--line); }
+  h1 { margin: 0; font-size: 14px; font-weight: 600; }
+  #status { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; }
+  #status-text { max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #dot { flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+  main { padding: 12px 14px 14px; display: grid; gap: 10px; }
+  button#toggle { width: 100%; padding: 9px; border: 0; border-radius: 8px; cursor: pointer;
+                  background: var(--accent); color: #fff; font: 600 13px "Segoe UI", sans-serif; }
+  button#toggle.on { background: var(--field); color: var(--fg); border: 1px solid var(--line); }
+  button#toggle:disabled { opacity: .5; cursor: default; }
+  label.row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  select { max-width: 140px; background: var(--field); color: var(--fg); border: 1px solid var(--line);
+           border-radius: 6px; padding: 4px 6px; font: inherit; }
+  .check { display: flex; align-items: center; gap: 8px; }
+  #packs { display: grid; gap: 6px; padding: 8px 10px; border: 1px solid var(--warn); border-radius: 8px; }
+  #packs button { padding: 6px; border: 0; border-radius: 6px; background: var(--warn); color: #fff; font: 600 12px "Segoe UI", sans-serif; cursor: pointer; }
+  #packs button:disabled { opacity: .7; cursor: default; }
+  .hint { color: var(--muted); font-size: 11.5px; }
+  a { color: var(--accent); cursor: pointer; text-decoration: none; font-size: 12px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Komaglot</h1>
+  <div id="status"><span id="dot"></span><span id="status-text" data-i18n="connecting"></span></div>
+</header>
+<main>
+  <button id="toggle" disabled data-i18n="pTranslate"></button>
+  <label class="check"><input type="checkbox" id="auto"> <span data-i18n="pAlways"></span></label>
+  <label class="check" data-i18n-title="pShotsHint"><input type="checkbox" id="shots"> <span data-i18n="pShots"></span></label>
+  <label class="row"><span data-i18n="pImgSrc"></span>
+    <select id="imgSrc"></select>
+  </label>
+  <label class="row"><span data-i18n="pDst"></span>
+    <select id="dst"></select>
+  </label>
+  <div id="packs" hidden></div>
+  <div class="hint"><span data-i18n="pHint"></span> <span data-i18n="pHintAlt"></span> <span id="shortcut"></span></div>
+  <a id="files" data-i18n="fTitle"></a>
+  <a id="settings" data-i18n="pSettings"></a>
+</main>
+<script type="module" src="popup.js"></script>
+</body>
+</html>

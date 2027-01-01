@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "Translates page text and images as you read: manga, webtoons and comics, with nothing else to install."
+  },
+  "cmdToggle": {
+    "message": "Translate this page / show the original"
+  },
+  "wTitle": {
+    "message": "Read in your language"
+  },
+  "wIntro": {
+    "message": "Translates comics, manga, webtoons and pages as you read them. You only set it up once."
+  },
+  "wTo": {
+    "message": "Which language do you want to read in?"
+  },
+  "wFrom": {
+    "message": "Which languages are your comics in?"
+  },
+  "wFromHint": {
+    "message": "Pick one or more. If another one shows up, its reader downloads by itself."
+  },
+  "wWith": {
+    "message": "What does the translating?"
+  },
+  "wChrome": {
+    "message": "Chrome's translator"
+  },
+  "wChromeHint": {
+    "message": "Free, nothing to configure. The text never leaves your computer."
+  },
+  "wIncluded": {
+    "message": "Included translator"
+  },
+  "wIncludedHint": {
+    "message": "Free, nothing to configure. It uses Firefox's open models, and the text never leaves your computer."
+  },
+  "wOwn": {
+    "message": "Your own model"
+  },
+  "wOwnHint": {
+    "message": "Better quality. You need LM Studio, Ollama, llama.cpp or a service with an API key."
+  },
+  "wOwnSetup": {
+    "message": "Set up the model"
+  },
+  "wOwnReady": {
+    "message": "Set up: $1"
+  },
+  "wOwnPending": {
+    "message": "Not set up yet."
+  },
+  "wPrepare": {
+    "message": "Download and start ($1 MB)"
+  },
+  "wPrepareNone": {
+    "message": "Save and start"
+  },
+  "wPickOne": {
+    "message": "Pick at least one language"
+  },
+  "wRetry": {
+    "message": "Try again"
+  },
+  "wReaderOf": {
+    "message": "Reader: $1"
+  },
+  "wPair": {
+    "message": "Translator: $1 → $2"
+  },
+  "wPreparing": {
+    "message": "Getting ready…"
+  },
+  "wDone": {
+    "message": "Done"
+  },
+  "wFailed": {
+    "message": "Download failed"
+  },
+  "wAgain": {
+    "message": "One more click needed"
+  },
+  "wReadyTitle": {
+    "message": "You're all set"
+  },
+  "wReady1": {
+    "message": "Open a page or a chapter."
+  },
+  "wReady2": {
+    "message": "Press $1 or click the Komaglot icon."
+  },
+  "wReady2NoKey": {
+    "message": "Click the Komaglot icon."
+  },
+  "wReady3": {
+    "message": "Keep reading: what's further down is translated before you get there."
+  },
+  "wPin": {
+    "message": "Tip: pin the icon from the extensions button to keep it handy."
+  },
+  "wPrivacy": {
+    "message": "Images are read on your computer. The readers are downloaded from Hugging Face once. The included translator is downloaded from Mozilla. If you use your own model, the text is sent to the address you set."
+  },
+  "wDetector": {
+    "message": "Speech bubble finder"
+  },
+  "wFinder": {
+    "message": "Text finder"
+  },
+  "lang": {
+    "message": "en"
+  },
+  "menuZone": {
+    "message": "Komaglot: translate part of this image"
+  },
+  "connecting": {
+    "message": "connecting…"
+  },
+  "pTranslate": {
+    "message": "Translate this page"
+  },
+  "pOriginal": {
+    "message": "Show original"
+  },
+  "pUnavailable": {
+    "message": "Not available on this page"
+  },
+  "pAlways": {
+    "message": "Always on this site"
+  },
+  "pShots": {
+    "message": "Read protected images from the screen"
+  },
+  "pShotsHint": {
+    "message": "For images the site won't let you download. Some browsers dim the page for a moment."
+  },
+  "pImgSrc": {
+    "message": "Text in images"
+  },
+  "pDst": {
+    "message": "Translate to"
+  },
+  "pAuto": {
+    "message": "Automatic"
+  },
+  "pHint": {
+    "message": "Click a translated bubble to see the original. Hover and press ↻ to translate it again."
+  },
+  "pShortcut": {
+    "message": "Shortcut: $1"
+  },
+  "pSettings": {
+    "message": "Choose what does the translating…"
+  },
+  "pOffline": {
+    "message": "not connected"
+  },
+  "pCold": {
+    "message": "$1: loading the model"
+  },
+  "pGet": {
+    "message": "Download $1 → $2"
+  },
+  "pGetting": {
+    "message": "Downloading $1 → $2… $3"
+  },
+  "pGetRetry": {
+    "message": "Try again: $1 → $2"
+  },
+  "oTitle": {
+    "message": "What does the translating"
+  },
+  "oOwnHint": {
+    "message": "Better quality. LM Studio, Ollama, llama.cpp or an OpenAI-compatible service with an API key. A small text model is enough."
+  },
+  "oUrl": {
+    "message": "Address"
+  },
+  "oModel": {
+    "message": "Model"
+  },
+  "oKey": {
+    "message": "API key (if needed)"
+  },
+  "oVision": {
+    "message": "The model accepts images"
+  },
+  "oVisionHint": {
+    "message": "Only cut-outs of the bubbles that were not read well are sent. The rest goes as text, which is faster."
+  },
+  "oSave": {
+    "message": "Save and test"
+  },
+  "oTesting": {
+    "message": "Testing…"
+  },
+  "oOk": {
+    "message": "Saved. $1 is responding."
+  },
+  "oOkCold": {
+    "message": "Saved. $1 is responding, but still has to load the model."
+  },
+  "oFail": {
+    "message": "Saved, but it isn't responding: $1"
+  },
+  "oWelcome": {
+    "message": "Back to the initial setup"
+  },
+  "cReread": {
+    "message": "Read and translate the whole image again"
+  },
+  "cZone": {
+    "message": "Select an area (panel or bubble) and translate it as one sentence"
+  },
+  "cImgError": {
+    "message": "couldn't read the image"
+  },
+  "cShotBusy": {
+    "message": "reading from the screen…"
+  },
+  "cShotWait": {
+    "message": "will be read once it's on screen"
+  },
+  "cShotOff": {
+    "message": "protected image · use ⬚"
+  },
+  "cReading": {
+    "message": "reading image…"
+  },
+  "cTranslating": {
+    "message": "translating $1/$2"
+  },
+  "cFailed": {
+    "message": "not translated: $1 · click the red dot"
+  },
+  "cRedo": {
+    "message": "Translate this sentence again (you can fix what was read)"
+  },
+  "cEdTitle": {
+    "message": "Text read from the image"
+  },
+  "cEdDrag": {
+    "message": "drag to move"
+  },
+  "cCancel": {
+    "message": "Cancel"
+  },
+  "cAgain": {
+    "message": "Translate again"
+  },
+  "cPending": {
+    "message": "Translating…"
+  },
+  "cTipTr": {
+    "message": "Click: see the original · ↻: translate again"
+  },
+  "cTipOrig": {
+    "message": "Click: see the translation · ↻: translate again"
+  },
+  "cTipFail": {
+    "message": "Couldn't translate. Click: try again · ↻: fix the text"
+  },
+  "cRetry": {
+    "message": "try again"
+  },
+  "cZoneHint": {
+    "message": "Drag over the panel or bubble · Esc to cancel"
+  },
+  "cZoneEmpty": {
+    "message": "no text found in that area"
+  },
+  "cPillText": {
+    "message": "text $1/$2"
+  },
+  "cPillImg": {
+    "message": "images $1/$2"
+  },
+  "cPillCold": {
+    "message": "The server is loading the model (this can take a few minutes)…"
+  },
+  "cPillFailed": {
+    "message": "Texts not translated: $1"
+  },
+  "cPillRetry": {
+    "message": "click to try again"
+  },
+  "cUpToDate": {
+    "message": "Up to date"
+  },
+  "cPillShots": {
+    "message": "protected images left: $1 · read once they're on screen"
+  },
+  "cPillPack": {
+    "message": "a language is missing: open the extension menu"
+  },
+  "cPillErrors": {
+    "message": "some images had errors"
+  },
+  "cPillScroll": {
+    "message": "new content is translated as you scroll"
+  },
+  "cPillGet": {
+    "message": "Downloading the reader (first time only)…"
+  },
+  "cPillGetTr": {
+    "message": "Downloading the translator (first time only)…"
+  },
+  "cLastError": {
+    "message": "Last error: $1"
+  },
+  "errLost": {
+    "message": "the connection to the extension was lost"
+  },
+  "errNoReply": {
+    "message": "no reply"
+  },
+  "errEngineStart": {
+    "message": "the reading engine didn't respond"
+  },
+  "errEngineClosed": {
+    "message": "the reading engine closed"
+  },
+  "errNotVisible": {
+    "message": "the image isn't visible"
+  },
+  "errImage": {
+    "message": "couldn't download the image: $1"
+  },
+  "errNeedsPair": {
+    "message": "the $1 → $2 translator has to be downloaded: open the extension menu"
+  },
+  "errNoPair": {
+    "message": "there is no translator for $1 → $2"
+  },
+  "errNoUrl": {
+    "message": "the server address is missing in the options"
+  },
+  "errTimeout": {
+    "message": "$1 took too long to respond"
+  },
+  "errConnect": {
+    "message": "couldn't connect to $1"
+  },
+  "errStatus": {
+    "message": "$1 replied $2: $3"
+  },
+  "errBadReply": {
+    "message": "the server sent a reply that couldn't be understood"
+  },
+  "errNoModel": {
+    "message": "the model “$1” isn't on the server. Available: $2"
+  },
+  "errModelGet": {
+    "message": "the download failed ($1)"
+  },
+  "errModelBad": {
+    "message": "the download is incomplete or isn't the expected one"
+  },
+  "pHintAlt": {
+    "message": "Alt+click text on the page to see the original."
+  },
+  "fTitle": {
+    "message": "Translate a file"
+  },
+  "fIntro": {
+    "message": "Open a comic as PDF, CBZ or images and save it translated as a PDF."
+  },
+  "fChoose": {
+    "message": "Choose files"
+  },
+  "fDrop": {
+    "message": "or drop them here"
+  },
+  "fStart": {
+    "message": "Translate"
+  },
+  "fCancel": {
+    "message": "Cancel"
+  },
+  "fProgress": {
+    "message": "Page $1 of $2"
+  },
+  "fDone": {
+    "message": "Done. Pages: $1"
+  },
+  "fPartial": {
+    "message": "Pages with untranslated text: $1."
+  },
+  "fRetry": {
+    "message": "Retry"
+  },
+  "fSave": {
+    "message": "Save PDF"
+  },
+  "fNoPages": {
+    "message": "There are no pages in these files."
+  },
+  "fBad": {
+    "message": "Could not open $1."
+  },
+  "fPassword": {
+    "message": "$1 is password-protected."
+  },
+  "fRights": {
+    "message": "Use it with files you have the right to copy."
+  },
+  "errEmpty": {
+    "message": "“$1” sent an empty reply. If it reasons before answering, turn that off in the options or try another model."
+  },
+  "oThink": {
+    "message": "Reasoning"
+  },
+  "oThinkHint": {
+    "message": "Reasoning before translating can take twice as long or more."
+  },
+  "oThinkOff": {
+    "message": "Off (faster)"
+  },
+  "oThinkLow": {
+    "message": "Low"
+  },
+  "oThinkHigh": {
+    "message": "High"
+  },
+  "oThinkAuto": {
+    "message": "Whatever the server uses"
+  },
+  "oFind": {
+    "message": "Find models"
+  },
+  "oFinding": {
+    "message": "Looking for models…"
+  },
+  "oFound": {
+    "message": "Available models: $1"
+  },
+  "oPick": {
+    "message": "Choose a model"
+  },
+  "oLoaded": {
+    "message": "$1 (loaded)"
+  },
+  "oOther": {
+    "message": "Type another name…"
+  },
+  "oReasoned": {
+    "message": "It took $1 s and reasoned before answering."
+  },
+  "oDirect": {
+    "message": "It took $1 s, without reasoning."
+  }
+}

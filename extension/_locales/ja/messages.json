@@ -1,0 +1,455 @@
+{
+  "extName": {
+    "message": "Komaglot"
+  },
+  "extDescription": {
+    "message": "ページの文章と画像を読みながら翻訳します。漫画、ウェブトゥーン、コミックに対応。ほかに何もインストールする必要はありません。"
+  },
+  "cmdToggle": {
+    "message": "このページを翻訳 / 原文に戻す"
+  },
+  "wTitle": {
+    "message": "自分の言語で読もう"
+  },
+  "wIntro": {
+    "message": "コミック、漫画、ウェブトゥーン、ウェブページを読みながら翻訳します。準備は最初の一度だけです。"
+  },
+  "wTo": {
+    "message": "どの言語に翻訳しますか？"
+  },
+  "wFrom": {
+    "message": "読むコミックは何語ですか？"
+  },
+  "wFromHint": {
+    "message": "一つ以上選んでください。ほかの言語が出てきたときは、読み取りデータを自動でダウンロードします。"
+  },
+  "wWith": {
+    "message": "何で翻訳しますか？"
+  },
+  "wChrome": {
+    "message": "Chrome の翻訳機能"
+  },
+  "wChromeHint": {
+    "message": "無料で設定も不要です。文章がパソコンの外に送られることはありません。"
+  },
+  "wIncluded": {
+    "message": "付属の翻訳機能"
+  },
+  "wIncludedHint": {
+    "message": "無料で設定も不要です。Firefox の公開モデルを使い、文章がパソコンの外に送られることはありません。"
+  },
+  "wOwn": {
+    "message": "自分のモデル"
+  },
+  "wOwnHint": {
+    "message": "より高品質です。LM Studio、Ollama、llama.cpp、または API キーのあるサービスが必要です。"
+  },
+  "wOwnSetup": {
+    "message": "モデルを設定"
+  },
+  "wOwnReady": {
+    "message": "設定済み: $1"
+  },
+  "wOwnPending": {
+    "message": "まだ設定されていません。"
+  },
+  "wPrepare": {
+    "message": "ダウンロードして始める（$1 MB）"
+  },
+  "wPrepareNone": {
+    "message": "保存して始める"
+  },
+  "wPickOne": {
+    "message": "言語を一つ以上選んでください"
+  },
+  "wRetry": {
+    "message": "再試行"
+  },
+  "wReaderOf": {
+    "message": "読み取りデータ: $1"
+  },
+  "wPair": {
+    "message": "翻訳: $1 → $2"
+  },
+  "wPreparing": {
+    "message": "準備中…"
+  },
+  "wDone": {
+    "message": "完了"
+  },
+  "wFailed": {
+    "message": "ダウンロードできませんでした"
+  },
+  "wAgain": {
+    "message": "もう一度クリックしてください"
+  },
+  "wReadyTitle": {
+    "message": "準備ができました"
+  },
+  "wReady1": {
+    "message": "ページや章を開きます。"
+  },
+  "wReady2": {
+    "message": "$1 を押すか、Komaglot のアイコンをクリックします。"
+  },
+  "wReady2NoKey": {
+    "message": "Komaglot のアイコンをクリックします。"
+  },
+  "wReady3": {
+    "message": "そのまま読み進めてください。先の部分は、たどり着く前に翻訳されます。"
+  },
+  "wPin": {
+    "message": "ヒント: 拡張機能ボタンからアイコンを固定すると便利です。"
+  },
+  "wPrivacy": {
+    "message": "画像はパソコン上で読み取られます。読み取りデータは Hugging Face から一度だけダウンロードします。付属の翻訳機能は Mozilla からダウンロードします。自分のモデルを使う場合、文章は設定したアドレスに送信されます。"
+  },
+  "wDetector": {
+    "message": "吹き出しの検出"
+  },
+  "wFinder": {
+    "message": "文字の検出"
+  },
+  "lang": {
+    "message": "ja"
+  },
+  "menuZone": {
+    "message": "Komaglot: この画像の一部を翻訳"
+  },
+  "connecting": {
+    "message": "接続中…"
+  },
+  "pTranslate": {
+    "message": "このページを翻訳"
+  },
+  "pOriginal": {
+    "message": "原文を表示"
+  },
+  "pUnavailable": {
+    "message": "このページでは使えません"
+  },
+  "pAlways": {
+    "message": "このサイトでは常に翻訳"
+  },
+  "pShots": {
+    "message": "保護された画像を画面から読み取る"
+  },
+  "pShotsHint": {
+    "message": "サイトがダウンロードを許可しない画像用です。ブラウザーによっては一瞬画面が暗くなります。"
+  },
+  "pImgSrc": {
+    "message": "画像内の言語"
+  },
+  "pDst": {
+    "message": "翻訳先"
+  },
+  "pAuto": {
+    "message": "自動検出"
+  },
+  "pHint": {
+    "message": "翻訳された吹き出しをクリックすると原文が見えます。マウスを重ねて ↻ を押すと翻訳し直します。"
+  },
+  "pShortcut": {
+    "message": "ショートカット: $1"
+  },
+  "pSettings": {
+    "message": "翻訳方法を選ぶ…"
+  },
+  "pOffline": {
+    "message": "未接続"
+  },
+  "pCold": {
+    "message": "$1: モデルを読み込み中"
+  },
+  "pGet": {
+    "message": "$1 → $2 をダウンロード"
+  },
+  "pGetting": {
+    "message": "$1 → $2 をダウンロード中… $3"
+  },
+  "pGetRetry": {
+    "message": "再試行: $1 → $2"
+  },
+  "oTitle": {
+    "message": "翻訳方法"
+  },
+  "oOwnHint": {
+    "message": "より高品質です。LM Studio、Ollama、llama.cpp、または OpenAI 互換のサービス。小さなテキストモデルで十分です。"
+  },
+  "oUrl": {
+    "message": "アドレス"
+  },
+  "oModel": {
+    "message": "モデル"
+  },
+  "oKey": {
+    "message": "API キー（必要な場合）"
+  },
+  "oVision": {
+    "message": "画像に対応したモデル"
+  },
+  "oVisionHint": {
+    "message": "うまく読み取れなかった吹き出しの切り抜きだけを送信します。残りはテキストで送るので高速です。"
+  },
+  "oSave": {
+    "message": "保存してテスト"
+  },
+  "oTesting": {
+    "message": "テスト中…"
+  },
+  "oOk": {
+    "message": "保存しました。$1 は応答しています。"
+  },
+  "oOkCold": {
+    "message": "保存しました。$1 は応答していますが、モデルの読み込みがまだです。"
+  },
+  "oFail": {
+    "message": "保存しましたが、応答がありません: $1"
+  },
+  "oWelcome": {
+    "message": "初期設定に戻る"
+  },
+  "cReread": {
+    "message": "画像全体を読み取り、翻訳し直す"
+  },
+  "cZone": {
+    "message": "範囲（コマや吹き出し）を選んで一つの文として翻訳"
+  },
+  "cImgError": {
+    "message": "画像を読み取れませんでした"
+  },
+  "cShotBusy": {
+    "message": "画面から読み取り中…"
+  },
+  "cShotWait": {
+    "message": "画面に表示されると読み取ります"
+  },
+  "cShotOff": {
+    "message": "保護された画像 · ⬚ を使用"
+  },
+  "cReading": {
+    "message": "画像を読み取り中…"
+  },
+  "cTranslating": {
+    "message": "翻訳中 $1/$2"
+  },
+  "cFailed": {
+    "message": "未翻訳: $1 · 赤い印をクリック"
+  },
+  "cRedo": {
+    "message": "この文を翻訳し直す（読み取った文字を直せます）"
+  },
+  "cEdTitle": {
+    "message": "画像から読み取った文字"
+  },
+  "cEdDrag": {
+    "message": "ドラッグで移動"
+  },
+  "cCancel": {
+    "message": "キャンセル"
+  },
+  "cAgain": {
+    "message": "翻訳し直す"
+  },
+  "cPending": {
+    "message": "翻訳中…"
+  },
+  "cTipTr": {
+    "message": "クリック: 原文を表示 · ↻: 翻訳し直す"
+  },
+  "cTipOrig": {
+    "message": "クリック: 翻訳を表示 · ↻: 翻訳し直す"
+  },
+  "cTipFail": {
+    "message": "翻訳できませんでした。クリック: 再試行 · ↻: 文字を直す"
+  },
+  "cRetry": {
+    "message": "再試行"
+  },
+  "cZoneHint": {
+    "message": "コマや吹き出しをドラッグで囲む · Esc でキャンセル"
+  },
+  "cZoneEmpty": {
+    "message": "範囲内に文字が見つかりません"
+  },
+  "cPillText": {
+    "message": "文章 $1/$2"
+  },
+  "cPillImg": {
+    "message": "画像 $1/$2"
+  },
+  "cPillCold": {
+    "message": "サーバーがモデルを読み込んでいます（数分かかることがあります）…"
+  },
+  "cPillFailed": {
+    "message": "未翻訳の文章: $1"
+  },
+  "cPillRetry": {
+    "message": "クリックで再試行"
+  },
+  "cUpToDate": {
+    "message": "翻訳済み"
+  },
+  "cPillShots": {
+    "message": "残りの保護された画像: $1 · 画面に表示されると読み取ります"
+  },
+  "cPillPack": {
+    "message": "言語が足りません。拡張機能のメニューを開いてください"
+  },
+  "cPillErrors": {
+    "message": "一部の画像でエラーがありました"
+  },
+  "cPillScroll": {
+    "message": "スクロールすると続きが翻訳されます"
+  },
+  "cPillGet": {
+    "message": "読み取りデータをダウンロード中（初回のみ）…"
+  },
+  "cPillGetTr": {
+    "message": "翻訳データをダウンロード中（初回のみ）…"
+  },
+  "cLastError": {
+    "message": "最後のエラー: $1"
+  },
+  "errLost": {
+    "message": "拡張機能との接続が切れました"
+  },
+  "errNoReply": {
+    "message": "応答がありません"
+  },
+  "errEngineStart": {
+    "message": "読み取りエンジンが応答しませんでした"
+  },
+  "errEngineClosed": {
+    "message": "読み取りエンジンが終了しました"
+  },
+  "errNotVisible": {
+    "message": "画像が表示されていません"
+  },
+  "errImage": {
+    "message": "画像をダウンロードできませんでした: $1"
+  },
+  "errNeedsPair": {
+    "message": "$1 → $2 の翻訳データが必要です。拡張機能のメニューを開いてください"
+  },
+  "errNoPair": {
+    "message": "$1 → $2 の翻訳には対応していません"
+  },
+  "errNoUrl": {
+    "message": "設定にサーバーのアドレスがありません"
+  },
+  "errTimeout": {
+    "message": "$1 が時間内に応答しませんでした"
+  },
+  "errConnect": {
+    "message": "$1 に接続できませんでした"
+  },
+  "errStatus": {
+    "message": "$1 の応答 $2: $3"
+  },
+  "errBadReply": {
+    "message": "サーバーの応答を解釈できませんでした"
+  },
+  "errNoModel": {
+    "message": "モデル「$1」はサーバーにありません。利用可能: $2"
+  },
+  "errModelGet": {
+    "message": "ダウンロードできませんでした（$1）"
+  },
+  "errModelBad": {
+    "message": "ダウンロードしたデータが不完全か、想定と異なります"
+  },
+  "pHintAlt": {
+    "message": "ページの文章は Alt+クリックで原文が見えます。"
+  },
+  "fTitle": {
+    "message": "ファイルを翻訳"
+  },
+  "fIntro": {
+    "message": "PDF、CBZ、画像の漫画を開き、翻訳した PDF を保存します。"
+  },
+  "fChoose": {
+    "message": "ファイルを選択"
+  },
+  "fDrop": {
+    "message": "またはここにドロップ"
+  },
+  "fStart": {
+    "message": "翻訳"
+  },
+  "fCancel": {
+    "message": "キャンセル"
+  },
+  "fProgress": {
+    "message": "$1 / $2 ページ"
+  },
+  "fDone": {
+    "message": "完了。ページ数: $1"
+  },
+  "fPartial": {
+    "message": "未翻訳の文字があるページ: $1"
+  },
+  "fRetry": {
+    "message": "再試行"
+  },
+  "fSave": {
+    "message": "PDF を保存"
+  },
+  "fNoPages": {
+    "message": "ファイルにページがありません。"
+  },
+  "fBad": {
+    "message": "$1 を開けませんでした。"
+  },
+  "fPassword": {
+    "message": "$1 はパスワードで保護されています。"
+  },
+  "fRights": {
+    "message": "複製する権利のあるファイルで使用してください。"
+  },
+  "errEmpty": {
+    "message": "「$1」の応答が空でした。回答前に推論するモデルなら、設定で推論をオフにするか、別のモデルを試してください。"
+  },
+  "oThink": {
+    "message": "推論"
+  },
+  "oThinkHint": {
+    "message": "翻訳前に推論すると、2倍以上の時間がかかることがあります。"
+  },
+  "oThinkOff": {
+    "message": "オフ（高速）"
+  },
+  "oThinkLow": {
+    "message": "少なめ"
+  },
+  "oThinkHigh": {
+    "message": "多め"
+  },
+  "oThinkAuto": {
+    "message": "サーバーの設定に従う"
+  },
+  "oFind": {
+    "message": "モデルを検索"
+  },
+  "oFinding": {
+    "message": "モデルを検索中…"
+  },
+  "oFound": {
+    "message": "利用可能なモデル: $1"
+  },
+  "oPick": {
+    "message": "モデルを選択"
+  },
+  "oLoaded": {
+    "message": "$1（読み込み済み）"
+  },
+  "oOther": {
+    "message": "別の名前を入力…"
+  },
+  "oReasoned": {
+    "message": "$1 秒かかりました（推論あり）。"
+  },
+  "oDirect": {
+    "message": "$1 秒かかりました（推論なし）。"
+  }
+}
